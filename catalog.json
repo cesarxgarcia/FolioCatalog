@@ -437,6 +437,22 @@
     "path": "versions/mara/2026-10-06-heroes/site/mara/index.html?v=a8251250"
   },
   {
+    "project": "orbispay",
+    "id": "figma",
+    "name": "Figma",
+    "page": "site/index.html",
+    "width": 1920,
+    "shipped": null,
+    "until": null,
+    "made": null,
+    "source": {
+      "kind": "figma",
+      "figma": "https://www.figma.com/design/vuxWsaWnWsmnBNPMNA6D7R/07-Orbis-_folio?node-id=12-3755"
+    },
+    "note": "The Figma 07 Orbis _folio frame built as one page. Never on the live folio. Its role dates (Jun 2020 - May 2021) are old material; the CV dates are the record.",
+    "path": "versions/orbispay/figma/site/index.html?v=ffe4d086"
+  },
+  {
     "project": "penfold",
     "id": "2020",
     "name": "Sqsp",
@@ -783,5 +799,21 @@
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
     "path": "versions/starcount/2026-10-06-heroes/site/starcount/index.html?v=7d8be5dd"
+  },
+  {
+    "project": "statefarm",
+    "id": "figma",
+    "name": "Figma",
+    "page": "site/index.html",
+    "width": 1920,
+    "shipped": null,
+    "until": null,
+    "made": null,
+    "source": {
+      "kind": "figma",
+      "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=20-38979"
+    },
+    "note": "The Figma 08 Statefarm _folio frame built as one page. Never on the live folio.",
+    "path": "versions/statefarm/figma/site/index.html?v=6fc45373"
   }
 ]

@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<meta name="robots" content="noindex">
+<title>OrbisPay · Early wage access</title>
+<meta name="description" content="OrbisPay: early access to earned wages for employees. The Figma 07 Orbis _folio frame built as one page.">
+<link rel="preload" href="fonts/Roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/RobotoMono.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Built from Figma "07 Orbis _folio" > orbis (12:3755), 1920 x 11824, 11 sections.
+   Every coordinate, size, colour and type value is read from the Figma file (get_metadata,
+   get_design_context and a read-only plugin dump of fills, strokes, effects and text segments).
+   The narrative text is live. The hero, the phone mockups and the dev-spec flow diagrams are
+   Figma's own exports of those regions (download_assets, scale 1 for @1x, scale 2 for the plain
+   file), cut by node bounds; see source/build/plates.py. */
+@font-face{font-family:'Roboto';src:url(fonts/Roboto.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Roboto';src:url(fonts/Roboto-Italic.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Roboto Mono';src:url(fonts/RobotoMono.woff2) format('woff2');font-weight:100 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Roboto Mono';src:url(fonts/RobotoMono-Italic.woff2) format('woff2');font-weight:100 700;font-style:italic;font-display:swap}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:#FFFFFF;-webkit-text-size-adjust:100%}
+body{background:#FFFFFF;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  font-feature-settings:"liga" 1}
+/* Forced line breaks (<br class="fb">): in two borderline lines Chrome fits one more word than
+   Figma does (by under 4px); the break is set where Figma's render breaks. */ /* Figma keeps ligatures in tracked text; Chrome drops them unless asked */
+img{display:block}
+
+.page{position:relative;width:1920px;margin:0 auto;background:#FFFFFF}
+.s{position:relative;width:1920px}
+.clip{overflow:hidden}
+.a{position:absolute}
+.nw{white-space:nowrap}
+.pre{white-space:pre-wrap}
+.i{font-style:italic}
+
+/* ---------- type: one class per Figma style ---------- */
+.roboto{font-family:'Roboto',sans-serif}
+.mono{font-family:'Roboto Mono',monospace}
+/* Roboto Bold 69, line height auto (Figma: 81), -2% */
+.h69{font-family:'Roboto',sans-serif;font-weight:700;font-size:69px;line-height:81px;letter-spacing:-1.38px;color:#2D3648;white-space:nowrap}
+/* Roboto Mono Medium 42, line height auto (Figma: 55), -2%, small caps */
+.m42{font-family:'Roboto Mono',monospace;font-weight:500;font-size:42px;line-height:55px;letter-spacing:-0.84px;color:#2D3648;white-space:nowrap}
+.smcp{font-variant-caps:small-caps}
+/* Roboto Bold 20/30 */
+.b20{font-family:'Roboto',sans-serif;font-weight:700;font-size:20px;line-height:30px;letter-spacing:0;color:#2D3648}
+/* Roboto Regular 20/30, -1.4% */
+.r20{font-family:'Roboto',sans-serif;font-weight:400;font-size:20px;line-height:30px;letter-spacing:-0.28px;color:#868F97}
+.rt{text-align:right}
+/* right-aligned, -0.28px tracking: on a line that ends without a wrapped space, CSS keeps the last glyph's
+   letter-spacing and the glyph ends 0.28px past the edge, where Figma ends it on the edge. An 0.28px
+   spacer at each such line end puts it back (wrapped lines already match). */
+.eol{display:inline-block;width:0.28px}
+/* Roboto Mono 24/36, #001818 at 60% layer opacity */
+.m24{font-family:'Roboto Mono',monospace;font-weight:400;font-size:24px;line-height:36px;letter-spacing:0;color:#001818;opacity:0.6}
+.views{font-family:'Roboto Mono',monospace;font-weight:700;font-size:24px;line-height:36px;letter-spacing:0;color:#334646;white-space:nowrap}
+.col{display:flex;flex-direction:column;align-items:flex-start}
+.col>*{width:100%}
+
+/* ---------- 02 07 Orbis (summary card instance 66:1333) ---------- */
+.intro{display:flex;flex-direction:column;align-items:flex-start;gap:40px;padding:96px 104px;height:810px;background:#FFFFFF}
+.title{display:flex;align-items:center;justify-content:center;gap:16px;padding:0 24px;height:42px}
+.title-rule{display:flex;align-items:center;box-shadow:inset 0 1px 0 #000000} /* stroke: top 1, inside */
+.t18{font-family:'Roboto Mono',monospace;font-size:18px;line-height:42px;letter-spacing:4.32px;text-transform:uppercase;color:#000000;white-space:nowrap;
+  margin-right:-3.96px} /* Figma's hug box is 117 (8 glyphs + 7 gaps = 116.64, rounded up); CSS adds an 8th gap */
+.cards{display:flex;align-items:flex-start;gap:8px}
+.summary{display:flex;flex-direction:column;align-items:center;justify-content:center;width:1024px;padding:64px;background:#F7F7F7;border-radius:24px}
+.summary-text{width:100%;font-family:'Roboto Mono',monospace;font-weight:400;font-size:18px;line-height:24px;letter-spacing:1.448px;color:#555555;white-space:pre-wrap} /* Figma 8% = 1.44px; Figma sets this face 0.008px/glyph wider than Chrome (measured: 0.5px drift over a line) */
+.details{display:flex;flex-direction:column;align-items:flex-start;gap:24px;padding:8px 56px;width:680px}
+.role{display:flex;flex-direction:column;padding:8px 0;color:#151515;width:293px}
+.role-h{font-family:'Roboto Mono',monospace;font-weight:400;font-size:24px;line-height:40px;letter-spacing:1.92px;text-transform:uppercase;
+  margin-right:-1.92px} /* the 293 box fits the line only without the trailing letter-spacing, as in Figma */
+.role-d{font-family:'Roboto Mono',monospace;font-weight:300;font-size:18px;line-height:32px;letter-spacing:0.54px}
+.pairs{display:flex;align-items:flex-start}
+.plist{display:flex;flex-direction:column;gap:38px}
+.pair{display:flex;flex-direction:column;color:#151515}
+.pair-h{font-family:'Roboto Mono',monospace;font-weight:500;font-size:16px;line-height:38px;letter-spacing:1.92px;text-transform:uppercase}
+.pair-v{font-family:'Roboto Mono',monospace;font-weight:300;font-size:18px;line-height:38px;letter-spacing:0.54px;white-space:pre-wrap}
+
+/* ---------- 03 suite ---------- */
+.suite-body{font-family:'Roboto',sans-serif;font-weight:300;font-size:32px;line-height:38px;letter-spacing:0.326px;color:#868F97;white-space:pre-wrap}
+/* line height auto: Figma 38. Tracking: Figma 1% = 0.32px; Figma sets Roboto Light a hair wider than Chrome
+   (0.5px over a 1150px line, measured on its render), so +0.006px per glyph, here and in .onb0 */
+.flowbox{left:1078px;top:379px;width:632px;height:318px;background:#FFFFFF}
+.flowbox-fill{left:28px;top:21px;width:576px;height:269px;background:#E5F8F8}
+/* 1px lines, stroke #2D3648 centred on an integer coordinate: Figma lands each on the pixel row/column before it */
+.ln{background:#2D3648}
+.flow-h{font-family:'Roboto Mono',monospace;font-weight:500;font-size:42px;line-height:42px;letter-spacing:-1.68px;color:#2D3648;white-space:nowrap}
+.flow-list{font-family:'Roboto Mono',monospace;font-weight:400;font-size:22px;line-height:40px;letter-spacing:0.22px;color:#2D3648}
+.li{position:relative}
+.li::before{content:"\2022";position:absolute;left:0;top:0}
+.flow-list .li{padding-left:27px} /* list indent: Figma's bullet and text positions, measured on its render */
+.flow-list .li::before{left:6px}
+.steps .li{padding-left:30px}
+.steps .li::before{left:12px}
+.note20{font-family:'Roboto',sans-serif;font-weight:400;font-size:20px;line-height:30px;letter-spacing:-0.28px;color:#868F97}
+
+/* ---------- 04 / 05 flows ---------- */
+.flowsec{background:#E5F8F8}
+.board{width:1137px;height:644px;overflow:visible}
+/* Frame 78 is 1136.851 x 643.647: drawn as an SVG rect so its right and bottom edges keep Figma's
+   fractional antialiasing (a CSS box snaps them to whole pixels). Inside stroke 2 = a centred 2px
+   stroke inset by 1, rx 15, so the outer corner radius is Figma's 16. */
+
+/* ---------- 06 onboarding 0 ---------- */
+.onb0{font-family:'Roboto',sans-serif;font-weight:300;font-size:32px;line-height:48px;letter-spacing:-0.314px;color:#2D3648;text-align:center;white-space:pre-wrap}
+.onb0 b{font-weight:700;font-variant-caps:all-small-caps} /* textCase SMALL_CAPS_FORCED */
+
+/* ---------- 07 design language ---------- */
+.r20b{font-family:'Roboto',sans-serif;font-weight:400;font-size:20px;line-height:30px;letter-spacing:-0.4px;color:#868F97}
+
+/* ---------- 08-10 onboarding ---------- */
+.onb1{background:#F4FFFF;box-shadow:inset 0 2px 0 #5CD6D6}   /* stroke top 2, inside */
+.onb2{background:#ECFFFF;box-shadow:inset 0 8px 0 #5CD6D6}   /* stroke top 8, inside */
+.onb3{background:#DDFFFF;box-shadow:inset 0 24px 0 #5CD6D6}  /* stroke top 24, inside */
+.med{font-weight:500;color:#74787D}
+.glyph-slot{display:inline-block;width:22.6px;height:1px} /* where the SF Pro glyph sits; its render is placed over it */
+
+/* ---------- 11 advancing ---------- */
+.adv-box{left:96px;top:260px;width:1728px;height:988px;background:#F7F7F7;border-radius:32px;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,0.08),0 2px 24px rgba(0,0,0,0.08)} /* stroke 1 inside #000 8%; drop shadow 0 2 24 #000 8% */
+.adv-text{font-family:'Roboto',sans-serif;font-weight:300;font-size:42px;line-height:60px;letter-spacing:-1.008px;color:#868F97;white-space:pre-wrap}
+.adv-text b{font-weight:500}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- 01 hero / 07 Orbis (66:1334) -->
+<section class="s" style="height:960px">
+  <img class="a" style="left:0;top:0" src="img/hero@1x.webp" srcset="img/hero@1x.webp 1x, img/hero.webp 2x" width="1920" height="960" alt="orbispay. Two phones: Get Advance, $42, Please confirm transaction; and Done, $20 have been transfered to your bank account.">
+</section>
+
+<!-- 02 07 Orbis (66:1333) -->
+<section class="s intro">
+  <div class="title">
+    <div class="title-rule"><h1 class="t18" style="font-weight:400">orbispay</h1></div>
+    <p class="t18" style="font-weight:300">early wage access</p>
+  </div>
+  <div class="cards">
+    <div class="summary">
+      <p class="summary-text">Early access to earned wages for employees. (Requires employer signup.)
+
+My first venture into the U.S. market, and first remote role after the lockdowns started. I joined initially as a consultant, and was quickly offered to join full time and take on more responsibility, namely with marketing and brand overall, taking advantage of my previous experience in advertising and graphic design.
+
+The very simple and straightforward app, grew in complexity as the opportunities to do more lured us into growing our teams, and the spec sheet. I welcomed the challenge in managing a remote team, from multiple countries, and interfacing with an engineering team, on yet a different timezone and culture (India).
+
+After much adjusting and learning, we managed to ship the first version, in the height of lockdowns, allowing our users early access to cash in a time of tremendous uncertainty, which was extremely rewarding.</p>
+    </div>
+    <div class="details">
+      <div class="role">
+        <p class="role-h">Director of Design</p>
+        <p class="role-d">Jun 2020 - May 2021</p>
+      </div>
+      <div class="pairs">
+        <div class="plist" style="width:304px">
+          <div class="pair"><p class="pair-h">Market</p><p class="pair-v">/B2C &amp; B2B
+Personal Finance</p></div>
+          <div class="pair"><p class="pair-h">platform</p><p class="pair-v">Mobile web + Desktop</p></div>
+        </div>
+        <div class="plist" style="width:264px">
+          <div class="pair"><p class="pair-h">location</p><p class="pair-v">/Remote
+U.S. company</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 suite (18:4863) -->
+<section class="s clip" style="height:963px">
+  <h2 class="a h69" style="left:330px;top:112px">Financial suite</h2>
+  <p class="a suite-body" style="left:330px;top:273px;width:584px">Very ambitious project from the start. The idea was to combine all major aspects of personal finance and aggregate it in a single app.
+
+The starting point was advance wages, and (recurring) saving. From there we’d expand into automated bill payments (up front or installments), private pension, investing, and international money remittance.
+
+Advance wages (pay-you-before-payday) seemed like a simple enough proposition to tackle. We quickly learned otherwise.</p>
+  <div class="a flowbox">
+    <div class="a flowbox-fill"></div>
+    <div class="a ln" style="left:0;top:25px;width:64px;height:1px"></div>
+    <p class="a flow-h" style="left:75px;top:-11px">Advance Wages flow</p>
+    <div class="a ln" style="left:512px;top:25px;width:120px;height:1px"></div>
+    <div class="a ln" style="left:32px;top:0;width:1px;height:318px"></div>
+    <div class="a ln" style="left:599px;top:0;width:1px;height:318px"></div>
+    <div class="a ln" style="left:0;top:285px;width:632px;height:1px"></div>
+    <div class="a flow-list" style="left:80px;top:60px;width:472px"><!-- Figma 59: its render sets Roboto Mono 22/40 1px lower than Chrome does (measured) -->
+      <p class="li">Calculate due wages &lt;today&gt;</p>
+      <p class="li">User chooses amount</p>
+      <p class="li">Confirm transaction</p>
+      <p class="li">Show remainder of salary after advance</p>
+    </div>
+  </div>
+  <p class="a note20" style="left:1207px;top:705px;width:375px">This turned out the be a lot more complex.</p>
+</section>
+
+<!-- 04 first flow (18:4919) -->
+<section class="s clip flowsec" style="height:772px">
+  <svg class="a board" style="left:96px;top:112px" viewBox="0 0 1137 644" aria-hidden="true"><rect x="1" y="1" width="1134.851" height="641.647" rx="15" fill="#F8FFFF" stroke="#4DC5C5" stroke-width="2"/></svg>
+  <img class="a" style="left:152px;top:168px" src="img/flow1@1x.webp" srcset="img/flow1@1x.webp 1x, img/flow1.webp 2x" width="1025" height="532" alt="First flow, 3 views: login, the Advance main spec note, the advance screen, the Confirmation pop up spec note, and the advance pop up.">
+  <p class="a views" style="left:1084px;top:688px">3 views</p>
+  <div class="a col" style="left:1288px;top:166px;width:520px;gap:48px">
+    <h2 class="m42" style="width:auto">First flow</h2>
+    <p class="m24 pre">Complexities started to creep from the very first draft. And not in a unexpected way, this was just the process of surfacing them — trying to get from A to B and identifying what was missing.
+
+In this scenario we had purposefully assumed a fully onboarded user. And if we consider that, the final flow was actually very very close to my first sketch.</p>
+  </div>
+</section>
+
+<!-- 05 second flow (18:5066) -->
+<section class="s clip flowsec" style="height:808px">
+  <svg class="a board" style="left:96px;top:48px" viewBox="0 0 1137 644" aria-hidden="true"><rect x="1" y="1" width="1134.851" height="641.647" rx="15" fill="#F8FFFF" stroke="#4DC5C5" stroke-width="2"/></svg>
+  <img class="a" style="left:159px;top:162px" src="img/flow2@1x.webp" srcset="img/flow2@1x.webp 1x, img/flow2.webp 2x" width="1011" height="415" alt="Second flow, 16 views: the onboarding flow map, branching on whether the company and the employee exist.">
+  <p class="a views" style="left:1069px;top:624px">16 views</p>
+  <div class="a col" style="left:1288px;top:80px;width:520px;gap:48px">
+    <h2 class="m42" style="width:auto">Second flow</h2>
+    <p class="m24 pre">Adding onboarding, exploded the views and dependencies.
+
+A great barrier to entry (and the biggest challenge of the project) was our dependency on Employers.
+
+Our business model was such that the dollar amount we advanced the user, was then paid back to us in the same transaction as the user’s paycheck, via their employer. This step was <span class="i">not</span> optional.</p>
+  </div>
+</section>
+
+<!-- 06 onboarding 0 (18:5700) -->
+<section class="s clip" style="height:944px">
+  <p class="a onb0" style="left:368px;top:120px;width:1184px"><b>Onboarding</b> was a joint effort between Sales, Engineering, Management, Design and Customer Support.
+
+Designing a simple flow that enabled business to submit employee information (daily) was a massive challenge as no two businesses had the same setup, with the majority running a manually-updated file on a spreadsheet.
+
+We also had to consider and comply with legal and data privacy requirements. So the Data/Engineering team went back and forth trying to come up with solutions, and these would often impose changes to the product design and flow.
+
+We eventually reached a stable enough architecture framework, and agreed on spec so I could iterate on the designs and flows. As a safeguard, I focused on the aesthetic<br class="fb">side and worked on the basic elements of the UI trying to establish a design language. This allowed engineering more time to mature the data structure.</p>
+  <img class="a" style="left:248px;top:60px" src="img/corners.svg" width="1425" height="825" alt=""><!-- Frame 145 at 248,60. Figma centres these 1px strokes on the node edge (two half-grey pixels); the export draws them on the pixel inside it, and a half-pixel shift does not survive Chrome's image snapping, so they land one crisp pixel in -->
+</section>
+
+<!-- 07 design language (20:5702) -->
+<section class="s clip" style="height:1075px">
+  <h2 class="a h69" style="left:483.5px;top:72px">Design language considerations</h2><!-- Figma box 483, w954, centred: its glyph run starts 0.5px into the box (measured) -->
+  <img class="a" style="left:0;top:219px" src="img/language@1x.webp" srcset="img/language@1x.webp 1x, img/language.webp 2x" width="1920" height="608" alt="Six screens, from the grey wireframes to the final design language: Payment cycle, Saved, Worked this month, Salary due, Current pay cycle, Get Advance with Please confirm transaction.">
+  <div class="a col" style="left:173px;top:845px;width:493px">
+    <h3 class="b20">Strong visual hierarchy </h3>
+    <p class="r20b">Once I had a feel for the amount of info we’d have in a single view, I felt we should exagerate the contrast between primary and secondary text. As users became familiar with the app, the majority of labels became mute.</p>
+  </div>
+  <div class="a col" style="left:714px;top:845px;width:493px">
+    <h3 class="b20">Inviting and non-technical</h3>
+    <p class="r20b">The majority of the users would download this app as part of a benefits package from the employer, so the design had to be both neutral and welcoming. Inviting and non-technical, to make everyone feel at home instantly.</p>
+  </div>
+  <div class="a col" style="left:1254px;top:845px;width:493px">
+    <h3 class="b20">Monospaced blue</h3>
+    <p class="r20b">An important consideration from the start was the use of a monospaced font — on such an app it was guaranteed there’d be a transactions table or list of sorts where monospaced fonts are crucial. And, blue. A nice blue.</p>
+  </div>
+</section>
+
+<!-- 08 onb1 (22:8349) -->
+<section class="s clip onb1" style="height:1897px">
+  <h2 class="a m42 smcp" style="left:80px;top:96px">Onboarding i</h2>
+  <img class="a" style="left:72px;top:231px" src="img/welcome@1x.webp" srcset="img/welcome@1x.webp 1x, img/welcome.webp 2x" width="589" height="355" alt="Welcome screen: Creating an account is free and you can keep the Orbis between jobs. Create new account.">
+  <img class="a" style="left:725px;top:104px" src="img/employer@1x.webp" srcset="img/employer@1x.webp 1x, img/employer.webp 2x" width="774" height="1648" alt="Four onboarding screens: Company info with zip code and company name; Good news, your company isn't registered yet, leave an email; OrbisPay, employee number; Is this you? Mary Jane, employed by OrbisPay.">
+  <div class="a col" style="left:80px;top:750px;width:581px">
+    <h3 class="b20 rt">Zip to narrow dropdown length</h3>
+    <p class="r20 rt">We wanted to avoid users having to type the name of the company as —many— did not guess correctly during our user interviews. So it had to be a dropdown with preset names (fuzzy matching was too big an undertaking for Eng. at this point)<span class="eol"></span></p>
+  </div>
+  <div class="a col" style="left:1563px;top:304px;width:272px">
+    <h3 class="b20">Helping users and Sales</h3>
+    <p class="r20">Specially in the beginning it was hard to get good leads for our Sales team. It was also likely that a random user downloading the app would <span class="i">not</span> have their employer registered with us yet. So by having the user supply the email we had a good in to reach out and make a potential deal, and it also allowed us to ping back the user when their employer became available.</p>
+  </div>
+  <div class="a col" style="left:80px;top:1406px;width:581px">
+    <h3 class="b20 rt">Privacy-conscious decision</h3>
+    <p class="r20 rt pre">We knew from interviewing, that less than 90% of users knew their employee number. But this was the strongest step in terms of privacy and making sure that the person creating the account was who they claimed they where.<span class="eol"></span>
+
+<span class="med">This however, was not the only step in protecting the users.<span class="eol"></span></span>
+
+To address potential user drop off, we offered help and steps on how the users could find such information via the <span class="glyph-slot" role="img" aria-label="info icon"></span> top-right.<span class="eol"></span>
+<span class="i">It’s on their pay-slip.<span class="eol"></span></span></p>
+  </div>
+  <img class="a" style="left:556px;top:1680px" src="img/help-glyph@1x.webp" srcset="img/help-glyph@1x.webp 1x, img/help-glyph.webp 2x" width="23" height="22" alt="">
+  <div class="a col steps" style="left:1563px;top:1140px;width:272px">
+    <h3 class="b20">3 steps</h3>
+    <div class="r20">
+      <p>All told, onboarding’s first stage [happy path] had 3 steps:</p>
+      <p class="li">Find employer</p>
+      <p class="li">Find yourself</p>
+      <p class="li">Agree to terms</p>
+      <p class="pre">
+Leveraging the data we processed from the employer side, we could onboard users with very little extra input.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 09 onb2 (26:12610) -->
+<section class="s clip onb2" style="height:1112px">
+  <h2 class="a m42 smcp" style="left:80px;top:104px">Onboarding ii</h2>
+  <img class="a" style="left:584px;top:112px" src="img/bank@1x.webp" srcset="img/bank@1x.webp 1x, img/bank.webp 2x" width="1173" height="812" alt="Three screens: first-time home with Add bank account; Link your bank account through Plaid; Link your debit card.">
+  <div class="a col" style="left:80px;top:338px;width:440px">
+    <h3 class="b20">First time /home</h3>
+    <p class="r20 pre">It’s very important for me that the user experiences the full app, as early as possible. So I take a lot of care in serving up any missing bits of onboarding that are required, in the right places, in the right context — it’s been my experience that the right prompt in the right context, is a far superior experience for the user, and also produces a much higher yield of positive engagement.
+
+—
+In this scenario, we still need the user to link their bank account — which doubles as a security<br class="fb">check. So instead of blocking the whole app until the user completes this step, we show as much as it is possible without a bank account linked (in this case, we can show almost all of it) and place the prompt for adding bank account, exactly in the part of the UI that will need the bank account.</p>
+  </div>
+  <div class="a col" style="left:592px;top:956px;width:1157px">
+    <h3 class="b20">Going Plaid</h3>
+    <p class="r20">It’s important to know when to partner and use 3rd party services. Integrating with Plaid gave us a massive leg up in terms of being able to link bank accounts safely and quickly, but it also acts as validation for the user to see a familiar service in a new unproven app.</p>
+  </div>
+</section>
+
+<!-- 10 onb3 (32:13046) -->
+<section class="s clip onb3" style="height:1107px">
+  <img class="a" style="left:1465px;top:215px" src="img/transactions@1x.webp" srcset="img/transactions@1x.webp 1x, img/transactions.webp 2x" width="375" height="812" alt="Account screen with Settings collapsed above Transactions.">
+  <img class="a" style="left:80px;top:215px" src="img/settings@1x.webp" srcset="img/settings@1x.webp 1x, img/settings.webp 2x" width="375" height="812" alt="Account screen with the Settings menu open: change employer, remove employer, add phone number, privacy policy, send feedback, get help, logout.">
+  <h2 class="a m42 smcp" style="left:80px;top:96px">Onboarding iii</h2>
+  <div class="a col" style="left:519px;top:279px;width:882px">
+    <h3 class="b20">Final nudge</h3>
+    <p class="r20">In terms of onboarding steps, adding your phone number was the last one — and it wasn’t mandatory. In fact if the user started the Add Phone flow and didn’t complete it, we’d remove the notification from the navbar. The phone number was required only for certain edge cases, so if the user adds it right away it won’t get in the way later on. But considering the likelihood of it being necessary, we give the user just that one nudge, mostly so they’d know the phone number input is there, and should they need it later on, they’d already been introduced to it.</p>
+  </div>
+  <div class="a col" style="left:519px;top:545px;width:882px">
+    <h3 class="b20">Interface Design Explorations</h3>
+    <p class="r20 pre">Every now and then, a set of constraints makes for a good exploratory incentive (and permission).
+
+<span class="i">Constraint #1</span> was the 3 tab navbar — we didn’t want to overwhelm the user with too many tabs, and we also didn’t want to have placeholders for upcoming features when we were still working on the first set.
+
+<span class="i">Constraint #2</span> was the need to show transaction history. This would show both Advances, and Savings (and more later on) and so didn’t quite belong to either screens.
+
+The 3rd tab existed originally as Settings, but all these settings were fairly mute, with notably low chance of usage. So I renamed it Account, which lends to the Account’s Transactions, and also Account Settings, and added a dropdown “menu” at the top for Settings, which when active extended all the way down hiding all transactions (leaving the title) overtaking the screen.</p>
+  </div>
+</section>
+
+<!-- 11 advancing (32:14314) -->
+<section class="s" style="height:1376px">
+  <div class="a adv-box">
+    <img class="a" style="left:88px;top:88px" src="img/advancing@1x.webp" srcset="img/advancing@1x.webp 1x, img/advancing.webp 2x" width="1189" height="812" alt="Advancing: Current pay cycle with Get Advance $240; Please confirm transaction; Done, $240 have been transfered to your bank account.">
+    <p class="a adv-text" style="left:1309px;top:404px;width:331px">Once you’re set up, <b>Slide, Tap, &amp;Done
+</b>to advance.</p>
+  </div>
+  <h2 class="a h69" style="left:200px;top:120px;letter-spacing:-2.898px">Advancing</h2>
+</section>
+
+</main>
+</body>
+</html>

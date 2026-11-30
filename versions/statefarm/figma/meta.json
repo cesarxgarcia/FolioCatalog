@@ -1,0 +1,15 @@
+{
+  "project": "statefarm",
+  "id": "figma",
+  "name": "Figma",
+  "page": "site/index.html",
+  "width": 1920,
+  "shipped": null,
+  "until": null,
+  "made": null,
+  "source": {
+    "kind": "figma",
+    "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=20-38979"
+  },
+  "note": "The Figma 08 Statefarm _folio frame built as one page. Never on the live folio."
+}

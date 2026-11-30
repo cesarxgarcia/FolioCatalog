@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<meta name="robots" content="noindex">
+<title>Statefarm · Insurance</title>
+<meta name="description" content="Statefarm Insurance: product designer, consulting. An internal tool for the Statefarm Claims department.">
+<link rel="preload" href="fonts/Roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/RobotoMono.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Built from Figma "08 Statefarm _folio" > statefarm (20:38979), 1920 x 8511, 8 sections.
+   Every coordinate, size, colour and type value below is read from the Figma file
+   (get_metadata / get_design_context / read-only plugin reads of fills and render bounds).
+   The frame is not scaled: its layout values are integers at 1920.
+   Line heights are Figma's text-box heights divided by their line count.
+   Roboto, Roboto Italic, Roboto Mono: the subsets the other Figma pages ship (variable wght).
+   Mockups, the hero, the photo and the Japanese shade scale are Figma renders of their nodes:
+   the plain file is the 2x export, @1x is Figma's own 1x render of the same node, placed at the
+   node's render bounds. */
+@font-face{font-family:'Roboto';src:url(fonts/Roboto.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Roboto';src:url(fonts/Roboto-Italic.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Roboto Mono';src:url(fonts/RobotoMono.woff2) format('woff2');font-weight:100 700;font-style:normal;font-display:swap}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:#FFFFFF;-webkit-text-size-adjust:100%}
+body{background:#FFFFFF;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block}
+ul{list-style:none}
+
+.page{position:relative;width:1920px;margin:0 auto;background:#FFFFFF;overflow:hidden}
+.s{position:relative;width:1920px;overflow:hidden}
+.a{position:absolute}
+.nw{white-space:nowrap}
+.r{text-align:right}
+
+/* ---------- type ---------- */
+/* Roboto Bold 69, auto (box 81), -2% */
+.t-h1{font-family:'Roboto',sans-serif;font-weight:700;font-size:69px;line-height:81px;letter-spacing:-1.38px;color:#2D3648;white-space:nowrap}
+/* Roboto Light 32, auto (box 38 per line), 1% */
+.t-lead{font-family:'Roboto',sans-serif;font-weight:300;font-size:32px;line-height:38px;letter-spacing:.32px;color:#868F97}
+/* Roboto Regular 24 / 32 */
+.t-body{font-family:'Roboto',sans-serif;font-weight:400;font-size:24px;line-height:32px;color:#868F97}
+/* Roboto ExtraBold 24, auto (box 28), -1.4% */
+.t-h3{font-family:'Roboto',sans-serif;font-weight:800;font-size:24px;line-height:28px;letter-spacing:-.336px;color:#2D3648;white-space:nowrap}
+/* Roboto Regular 24, auto (box 28), 1% */
+.t-prop{font-family:'Roboto',sans-serif;font-weight:400;font-size:24px;line-height:28px;letter-spacing:.24px;color:#8C8C8C;white-space:nowrap}
+/* Roboto Mono Medium 42 */
+.t-mono-h{font-family:'Roboto Mono',monospace;font-weight:500;font-size:42px;color:#2D3648;text-align:center;white-space:nowrap}
+/* Roboto Mono Regular 20, auto (box 26) */
+.t-note{font-family:'Roboto Mono',monospace;font-weight:400;font-size:20px;line-height:26px;color:#393939;white-space:nowrap}
+/* Roboto Mono Medium 18, auto (box 24 per line), 1% */
+.t-aside{font-family:'Roboto Mono',monospace;font-weight:500;font-size:18px;line-height:24px;letter-spacing:.18px;color:#B0B0B0}
+/* Roboto Bold 22 / 30, -1.4% */
+.t-list{font-family:'Roboto',sans-serif;font-weight:700;font-size:22px;line-height:30px;letter-spacing:-.308px;color:#2D3648}
+/* Roboto Bold 20 / 30 */
+.t-cap-h{font-family:'Roboto',sans-serif;font-weight:700;font-size:20px;line-height:30px;color:#2D3648}
+/* Roboto Regular 22 / 30, -1.4% */
+.t-cap{font-family:'Roboto',sans-serif;font-weight:400;font-size:22px;line-height:30px;letter-spacing:-.308px;color:#868F97}
+
+/* Figma unordered lists: text at the list indent; the font's own bullet (U+2022) sits centred in
+   the indent (the API gives the indent, not the marker position; centring checked against the render) */
+.dot li{position:relative}
+.dot li::before{content:"\2022";position:absolute;top:0;right:100%;text-align:center;letter-spacing:0}
+.dot-48 li{margin-inline-start:48px}.dot-48 li::before{width:48px}
+.dot-36 li{margin-inline-start:36px}.dot-36 li::before{width:36px}
+.dot-33 li{margin-inline-start:33px}.dot-33 li::before{width:33px}
+.reg{font-weight:400}
+.it{font-style:italic}
+.bi{font-weight:700;font-style:italic}
+
+/* ---------- 01 hero ---------- */
+.hero{height:960px}
+
+/* ---------- 02 desc (auto-layout, mirrored as flex) ---------- */
+.desc{height:738px;background:#FFFFFF;display:flex;flex-direction:column;gap:40px;align-items:flex-start;padding:96px 104px}
+.kick-row{display:flex;gap:16px;align-items:center;justify-content:center;padding:0 24px}
+.kicker{font-family:'Roboto Mono',monospace;font-size:18px;line-height:42px;letter-spacing:4.32px;text-transform:uppercase;color:#000000;white-space:nowrap}
+.kicker-a{font-weight:400;box-shadow:inset 0 1px 0 #000000} /* 1px top stroke, inside */
+.kicker-b{font-weight:300}
+.trk-k{margin-right:-4.32px} /* Figma's text box excludes the trailing 4.32px tracking; the stroked box and the 16px gap follow it */
+.cards{display:flex;gap:8px;align-items:flex-start}
+.card{background:#F7F7F7;border-radius:24px;width:1024px;padding:64px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card-text{width:100%;font-family:'Roboto Mono',monospace;font-weight:400;font-size:18px;line-height:24px;letter-spacing:1.44px;color:#555555}
+.details{display:flex;flex-direction:column;gap:24px;align-items:flex-start;padding:8px 56px;color:#151515}
+.role-blk{display:flex;flex-direction:column;align-items:flex-start;padding:8px 0}
+.role{font-family:'Roboto Mono',monospace;font-weight:400;font-size:24px;line-height:40px;letter-spacing:1.92px;text-transform:uppercase}
+.dates{font-family:'Roboto Mono',monospace;font-weight:300;font-size:18px;line-height:32px;letter-spacing:.54px}
+.det-row{display:flex;align-items:flex-start}
+.det-col{display:flex;flex-direction:column;gap:38px;align-items:flex-start}
+.pair{display:flex;flex-direction:column;align-items:flex-start;width:100%}
+.dl{font-family:'Roboto Mono',monospace;font-weight:500;font-size:16px;line-height:38px;letter-spacing:1.92px;text-transform:uppercase}
+.dd{font-family:'Roboto Mono',monospace;font-weight:300;font-size:18px;line-height:38px;letter-spacing:.54px}
+
+/* ---------- 03 requirements ---------- */
+.rot-box{display:flex;align-items:center;justify-content:center}
+.rot{flex:none;transform:rotate(-8deg)} /* Figma rotation 8 (counter-clockwise) */
+.callout{font-family:'Roboto',sans-serif;font-weight:700;font-size:24px;line-height:28px;letter-spacing:.24px;color:#D33731;white-space:nowrap}
+.arrow-in{position:relative;width:117.849px;height:72.23px}
+.arrow-img{position:absolute;top:-2.08%;right:-1.27%;bottom:-2.08%;left:-4.9%;width:auto;height:auto}
+.trk-a{margin-right:-.18px} /* right-aligned: cancels the trailing .18px tracking Figma's box does not hold */
+
+/* ---------- 04 first steps ---------- */
+.trk-42{margin-right:1.68px} /* centred: cancels the trailing -1.68px tracking */
+.t-steps{line-height:42px;letter-spacing:-1.68px}
+.wire{width:375px;height:667px;background:#FFFFFF;border:4px solid #000000;border-radius:24px;overflow:clip}
+.wire-bar{position:absolute;left:-4px;width:375px;height:64px;background:#B0DCFF;border:4px solid #34AFF7}
+.wire-list{position:absolute;left:20px;top:100px;display:flex;flex-direction:column;gap:32px;align-items:flex-start}
+.wire-row{width:327px;height:48px;background:#B0DCFF;border:4px solid #34AFF7;border-radius:16px}
+.props{display:flex;align-items:center;justify-content:center;padding-left:24px;box-shadow:inset 3px 0 0 #000000} /* 3px left stroke, inside */
+
+/* ---------- 05 progress ---------- */
+.chev{top:-24px;width:600px;height:1080px;transform:scaleX(-1)} /* Figma: rotate 180 + flip vertical */
+.prog{display:flex;flex-direction:column;gap:72px;align-items:flex-start;width:320px}
+
+/* ---------- 07 fine tuning ---------- */
+.trk-84{margin-right:.84px} /* centred: cancels the trailing -.84px tracking */
+.t-fine{line-height:55px;letter-spacing:-.84px}
+.cap{display:flex;flex-direction:column;align-items:flex-start;width:375px}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- 01 hero -->
+<section class="s hero" aria-label="Statefarm">
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;font-family:'Roboto',sans-serif">Statefarm</h1>
+  <img src="img/hero@1x.webp" srcset="img/hero@1x.webp 1x, img/hero.webp 2x" alt="Statefarm logo beside the redesigned Messages screen, on a sumi-e landscape" width="1920" height="960" decoding="async">
+</section>
+
+<!-- 02 desc -->
+<section class="s desc" aria-label="Summary">
+  <div class="kick-row">
+    <div class="kicker kicker-a"><span class="trk-k">statefarm</span></div>
+    <div class="kicker kicker-b"><span class="trk-k">insurance</span></div>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <p class="card-text">Internal tool for Statefarm Claims department.<br>&#8203;<br>This is used by field agents to interact with client messages and is an essential tool in their daily planning, with multiple touch points throughout the day. I was able to “virtually” shadow a couple of their agents, and assess the potential for improvement upon their then current app. The main focus was on cutting unused features, and considerably developing the others. A personal focus was making the app pleasant to use, which often is missed with internal or professional tools.<br>&#8203;<br>As a consulting job for such a big corporation, it was fairly hard to gather any feedback or insight once final handover was complete and my contract was up. I like to think it’s live and implemented according to my designs, and everybody loves it.</p>
+    </div>
+    <div class="details">
+      <div class="role-blk">
+        <h2 class="role">Product Designer _consulting</h2>
+        <p class="dates">Q2 2021</p>
+      </div>
+      <dl class="det-row">
+        <div class="det-col" style="width:304px">
+          <div class="pair"><dt class="dl">Market</dt><dd class="dd">/B2B<br>Insurance</dd></div>
+          <div class="pair"><dt class="dl">platform</dt><dd class="dd">iOS &amp; Android</dd></div>
+        </div>
+        <div class="det-col" style="width:264px">
+          <div class="pair"><dt class="dl">location</dt><dd class="dd">/Remote<br>U.S. company</dd></div>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 03 requirements -->
+<section class="s" style="height:1229px;background:#FFFFFF" aria-label="Requirement mapping">
+  <h2 class="a t-h1" style="left:168px;top:96px">Requirement mapping</h2>
+  <div class="a t-lead" style="left:168px;top:273px;width:480px">
+    <p>I started this project with a very dry brief and a loose overview on:</p>
+    <ul class="dot dot-48"><li>what the app did</li><li>how it was used</li><li>by whom</li><li>and what for.</li></ul>
+    <p>&#8203;</p>
+    <p>Then got one (1) screenshot of the app, and a deadline.</p>
+    <p>&#8203;</p>
+    <p>—</p>
+    <p>Not all conditions will be perfect, so work with what you have.</p>
+    <p>&#8203;</p>
+    <p>I had a screenshot to dissect, and a clear cut goal: <span class="reg">improve upon</span>.</p>
+  </div>
+  <img class="a" src="img/s03-original-mapped@1x.webp" srcset="img/s03-original-mapped@1x.webp 1x, img/s03-original-mapped.webp 2x" alt="The one screenshot of the original Messages screen, faded, to map its properties" width="375" height="812" style="left:1041px;top:257px" loading="lazy" decoding="async">
+  <!-- left notes: right edge at 1009 -->
+  <p class="a t-note r" style="right:911px;top:305px">something</p>
+  <p class="a t-note r" style="right:911px;top:374px">filter by unread</p>
+  <p class="a t-note r" style="right:911px;top:421px">Peter Kin</p>
+  <p class="a t-note r" style="right:911px;top:449px">text message?</p>
+  <p class="a t-note r" style="right:911px;top:509px">audio soundwave</p>
+  <p class="a t-note r" style="right:911px;top:550px">phone number</p>
+  <p class="a t-note r" style="right:911px;top:602px">date received</p>
+  <p class="a t-note r" style="right:911px;top:643px">date last played</p>
+  <p class="a t-note r" style="right:911px;top:740px">can add notes</p>
+  <p class="a t-note r" style="right:911px;top:862px">can delete</p>
+  <p class="a t-note r" style="right:911px;top:912px">just Peter</p>
+  <p class="a t-aside r" style="left:689px;top:942px;width:320px"><span class="trk-a">will have entries from multiple sources</span></p>
+  <p class="a t-note r" style="right:911px;top:1013px">this screen is<br>“Messages”</p>
+  <p class="a t-note" style="left:1053px;top:1101px;width:157px;text-align:center">“Preferences”<br>with a star</p>
+  <p class="a t-note" style="left:1247px;top:1101px">“SMS”</p>
+  <p class="a t-aside nw" style="left:1247px;top:1131px">related to “Message text goes here”?</p>
+  <!-- right notes: left edge at 1448 -->
+  <p class="a t-note" style="left:1448px;top:305px">search</p>
+  <p class="a t-note" style="left:1448px;top:374px">more filters?</p>
+  <p class="a t-note" style="left:1448px;top:421px">date received? (doesn’t match)</p>
+  <p class="a t-aside" style="left:1448px;top:451px;width:392px">was not able to confirm, but screenshot is clearly not live app; phone: 12121212121212</p>
+  <p class="a t-note" style="left:1448px;top:550px">phone button? call action?</p>
+  <p class="a t-note" style="left:1448px;top:693px;width:249px">duration</p>
+  <p class="a t-aside" style="left:1448px;top:723px;width:392px">shorter than the soundwave 🫣</p>
+  <p class="a t-note" style="left:1448px;top:797px">another entry from Peter Kin</p>
+  <p class="a t-aside" style="left:1448px;top:827px;width:360px">will have multiple entries from same source</p>
+  <p class="a t-note" style="left:1448px;top:966px">another entry from just Peter</p>
+  <p class="a t-note" style="left:1448px;top:1013px;width:296px">“FAQS”</p>
+  <p class="a t-aside" style="left:1448px;top:1043px;width:268px">I knew what this was from the brief actually</p>
+  <!-- Group 12: callout and arrow, both rotated 8 degrees in Figma -->
+  <div class="a rot-box" style="left:1542.71px;top:74.84px;width:254.37px;height:90.109px">
+    <p class="rot callout">21 different properties<br><span class="reg">nice start.</span></p>
+  </div>
+  <div class="a rot-box" style="left:1413.78px;top:131.4px;width:126.755px;height:87.929px" aria-hidden="true">
+    <div class="rot arrow-in"><img class="arrow-img" src="img/arrow.svg" alt=""></div>
+  </div>
+</section>
+
+<!-- 04 first steps -->
+<section class="s" style="height:997px;background:#F7F7F7" aria-label="First steps">
+  <h2 class="a t-mono-h t-steps" style="left:677px;top:96px;width:567px"><span class="trk-42">First steps: get a grip.</span></h2>
+  <div class="a t-body" style="left:144px;top:256px;width:480px">
+    <p>An easy way to get started is just to take inventory of what you have, and apply some basic design concepts to what’s already there. (Without removing or adding.)</p>
+    <p>&#8203;</p>
+    <ul class="dot dot-36"><li>Apply Visual and Information hierarchy.</li><li>Adhere to common UI/UX metaphors. </li><li>Check for usability red flags and fix them.</li></ul>
+  </div>
+  <p class="a t-body" style="left:144px;top:789px;width:480px">The goal was to gain traction and get something going. Then iterate.</p>
+  <div class="a wire" style="left:696px;top:218px" role="img" aria-label="Wireframe: a header bar, seven message rows and a navbar">
+    <div class="wire-bar" style="top:-4px"></div>
+    <div class="wire-list"><div class="wire-row"></div><div class="wire-row"></div><div class="wire-row"></div><div class="wire-row"></div><div class="wire-row"></div><div class="wire-row"></div><div class="wire-row"></div></div>
+    <div class="wire-bar" style="bottom:-4px"></div>
+  </div>
+  <ul class="a t-h3 dot dot-36" style="left:1095px;top:234px"><li>Search/Filter</li></ul>
+  <ul class="a t-h3 dot dot-36" style="left:1095px;top:318px"><li>A list of messages</li></ul>
+  <p class="a t-prop" style="left:1152px;top:370px">&lt;message properties&gt;</p>
+  <div class="a props" style="left:1184px;top:422px"><p class="t-prop">Sender [name/number]<br>Received [date]<br>Audio<br>Actions</p></div>
+  <div class="a props" style="left:1224px;top:558px"><p class="t-prop">Play/Pause<br>Call back<br>Add note<br>Delete</p></div>
+  <ul class="a t-h3 dot dot-36" style="left:1095px;top:841px"><li>Navbar</li></ul>
+  <img class="a" src="img/wireframe-navbar.svg" alt="Wireframe of the navbar with four buttons" width="327" height="315" style="left:1457px;top:522px">
+</section>
+
+<!-- 05 progress -->
+<section class="s" style="height:1032px;background:#FFFFFF" aria-label="Progress. Iterate. Refine.">
+  <img class="a chev" src="img/chevron.svg" alt="" style="left:-300px">
+  <img class="a chev" src="img/chevron.svg" alt="" style="left:340px">
+  <img class="a chev" src="img/chevron.svg" alt="" style="left:980px">
+  <img class="a chev" src="img/chevron.svg" alt="" style="left:1620px">
+  <img class="a" src="img/s05-iterations@1x.webp" srcset="img/s05-iterations@1x.webp 1x, img/s05-iterations.webp 2x" alt="Three iterations of the Messages screen, from grey wireframe to first styled UI" width="1023" height="680" style="left:313px;top:112px" loading="lazy" decoding="async">
+  <div class="a prog" style="left:1415px;top:248px">
+    <p class="t-body" style="width:100%;color:#2D3648">Progress. Iterate. Refine.</p>
+    <p class="t-body" style="width:100%">In the first iterations, I tried to evolve both the UI and the UX hand in hand.<br>&#8203;<br>Conceptually the UX is still pretty loose, so the UI is more forgiving as well. This allows me to test things without committing right away, which allows me to tweak and change course when needed without sacrificing speed.</p>
+  </div>
+  <ul class="a t-list dot dot-33" style="left:313px;top:816px;width:314px"><li>menu bar</li><li>list</li><li>favorites</li><li>list item actions</li></ul>
+  <ul class="a t-list dot dot-33" style="left:667px;top:816px;width:314px"><li>player</li><li>player actions</li><li>list item details</li><li>list item grouping</li></ul>
+  <ul class="a t-list dot dot-33" style="left:1021px;top:816px;width:314px"><li>initial UI styling</li><li>finer details</li><li>icons</li><li>mock data</li></ul>
+</section>
+
+<!-- 06 color -->
+<section class="s" style="height:1040px;background:#FFFFFF" aria-label="Shape begets color">
+  <div class="a" style="left:660px;top:0;width:600px;height:1px;background:#FC2929"></div>
+  <h2 class="a t-h1" style="left:330px;top:96px">Shape begets color</h2>
+  <p class="a t-lead" style="left:330px;top:241px;width:920px">Shapes, sizes, and functionality were evolving, but the shades of shades of shades were getting out of hand. I had to shift focus and start honing in on color which was now the limiting factor.</p>
+  <img class="a" src="img/s06-shades-study@1x.webp" srcset="img/s06-shades-study@1x.webp 1x, img/s06-shades-study.webp 2x" alt="Grid of greyscale screen studies" width="631" height="522" style="left:0;top:443px" loading="lazy" decoding="async">
+  <img class="a" src="img/s06-original-screen@1x.webp" srcset="img/s06-original-screen@1x.webp 1x, img/s06-original-screen.webp 2x" alt="A tall screen of the app in greys with red indicators" width="92" height="511" style="left:678.453px;top:448.081px" loading="lazy" decoding="async">
+  <p class="a t-body" style="left:818.318px;top:443px;width:288px">Statefarm has but one brand color: <b style="font-weight:700;color:#FC2929">Red #FC2929</b>.<br>&#8203;<br>That’s tricky, for a UI that required various indicators, alerts, and other subtleties. <br>&#8203;<br>I turned to <span class="bi">sumi-e</span> for inspiration<span class="it">.</span> The Japanese traditional painting style, which dissolves the ink in water to get the many shades of <span class="it">sumi</span> on the rice paper, frequently paired with red accents.</p>
+  <img class="a" src="img/s06-grey-shades@1x.webp" srcset="img/s06-grey-shades@1x.webp 1x, img/s06-grey-shades.webp 2x" alt="グレーの50シェード (fifty shades of grey), fading, over a red, black and grey swatch scale" width="26" height="522" style="left:1154.318px;top:443px" loading="lazy" decoding="async">
+  <img class="a" src="img/s06-sumie@1x.webp" srcset="img/s06-sumie@1x.webp 1x, img/s06-sumie.webp 2x" alt="Sumi-e painting of two boars in grey ink, with a red sun and red blossoms" width="692" height="521" style="left:1228.318px;top:443.081px" loading="lazy" decoding="async">
+</section>
+
+<!-- 07 fine tuning -->
+<section class="s" style="height:1128px;background:#FFFFFF" aria-label="Fine tuning">
+  <h2 class="a t-mono-h t-fine" style="left:825px;top:64px;width:270px"><span class="trk-84">Fine tuning</span></h2>
+  <div class="a" style="left:138px;top:199px;width:512px;display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+    <h3 class="t-h3" style="width:100%">The player</h3>
+    <p class="t-body" style="width:100%">There would be tremendous interaction and functionality built into this component.<br>&#8203;<br>This required many considerations to come into play.</p>
+  </div>
+  <div class="a" style="left:138px;top:223px;width:1644px;height:803px">
+    <div class="a" style="left:0;top:377px">
+      <img src="img/s07-rollback@1x.webp" srcset="img/s07-rollback@1x.webp 1x, img/s07-rollback.webp 2x" alt="Player with 15s and 5s roll back buttons" width="375" height="222" loading="lazy" decoding="async">
+      <div class="cap" style="margin-top:24px"><h3 class="t-cap-h" style="width:375px">15s and 5s roll back</h3><p class="t-cap" style="width:375px">User could fine skim with the playhead but it’s often easier to catch that last word or sentence with a dedicated pull back button. This avoids fumbling the skim and losing your place in the track.</p></div>
+    </div>
+    <div class="a" style="left:423px;top:269px">
+      <img src="img/s07-voice-notes@1x.webp" srcset="img/s07-voice-notes@1x.webp 1x, img/s07-voice-notes.webp 2x" alt="Player recording a voice note" width="375" height="330" loading="lazy" decoding="async">
+      <div class="cap" style="margin-top:24px"><h3 class="t-cap-h" style="width:375px">Voice notes</h3><p class="t-cap" style="width:375px">This feature came to be “in reverse”. As I was thinking what the context of the user was, I figured they can <span class="it">listen</span> for the audio message, then they can listen for their own notes.</p></div>
+    </div>
+    <div class="a" style="left:846px;top:78px">
+      <img src="img/s07-reminders@1x.webp" srcset="img/s07-reminders@1x.webp 1x, img/s07-reminders.webp 2x" alt="Player with a reminder date picker" width="375" height="521" loading="lazy" decoding="async">
+      <div class="cap" style="margin-top:24px"><h3 class="t-cap-h" style="width:375px">Reminders</h3><p class="t-cap" style="width:375px">It’s only natural that some of these messages could not be acted on immediately, requiring the user to call back, or reference the notes at a later date.</p></div>
+    </div>
+    <div class="a" style="left:1269px;top:0">
+      <img src="img/s07-edge-case@1x.webp" srcset="img/s07-edge-case@1x.webp 1x, img/s07-edge-case.webp 2x" alt="Player with a text note open over the keyboard" width="375" height="599" loading="lazy" decoding="async">
+      <div class="cap" style="margin-top:24px"><h3 class="t-cap-h" style="width:375px">Edge case</h3><p class="t-cap" style="width:375px">This was actually the first screen I worked on as it was the tallest possible combination. Ensuring this worked and fit in the screen, would validate all other scenarios too.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 final -->
+<section class="s" style="height:1387px;background:#FFFFFF" aria-label="Requirements, check">
+  <h2 class="a t-h1" style="left:168px;top:96px">Requirements, check</h2>
+  <!-- Frame 151 render bounds: the 40px drop shadow (0 2 40, 8% black) grows it to 1628 x 892 -->
+  <img class="a" src="img/s08-final-screens@1x.webp" srcset="img/s08-final-screens@1x.webp 1x, img/s08-final-screens.webp 2x" alt="Four final screens: filters, unread filter, the player over the list, and the menu" width="1628" height="892" style="left:146px;top:211px" loading="lazy" decoding="async">
+  <p class="a t-lead" style="left:180px;top:1133px;width:1560px">Basic usability metaphors and best practices where the initial linchpin, enabling me to piece apart the original design, then built it back up with better affordances and a unified look and feel.<br>&#8203;<br>The final product accounted for all required functionality, with a few added niceties where possible.</p>
+</section>
+
+</main>
+<script>
+/* Fixed 1920px design shown as a centred column: it renders COLUMN px wide at most, and
+   shrinks to fit narrower windows instead of reflowing. Open with #1x for the page at 1:1. */
+(function(){
+  if (location.hash === '#1x') return;
+  var COLUMN = 1280;
+  var r=document.documentElement;
+  function fit(){ r.style.zoom = 1; r.style.zoom = Math.min(COLUMN, r.clientWidth) / 1920; }
+  fit(); addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

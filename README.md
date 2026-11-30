@@ -88,6 +88,13 @@ request left localhost.
 | starcount | `2024-07-09` | Figma: the Figma "Audiences _air" frame, built as one page | never | |
 | starcount | `2026-07-29` | Lite: the live page, as of 24 Sep 2026 | 29 Jul 2026 01:51 | live |
 
+## State Farm, OrbisPay
+
+| project | id | what | shipped | left the folio |
+|---|---|---|---|---|
+| statefarm | `figma` | Figma: the Figma "08 Statefarm _folio" frame, built as one page (notes in `source/NOTES.md`) | never | |
+| orbispay | `figma` | Figma: the Figma "07 Orbis _folio" frame, built as one page (notes in `source/NOTES.md`); its role dates are old material | never | |
+
 ## DONE
 
 | id | what | shipped | left the folio |
