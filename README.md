@@ -5,7 +5,7 @@ left Claude. Each version is the complete page as code in this repo (HTML, CSS, 
 images), with no link out to where it came from. Open any `site/…/index.html` and it
 works, offline, forever.
 
-Live at **https://cesarxdesign.github.io/FolioCatalog/** on GitHub Pages, separate from the
+Live at **https://cesarxgarcia.github.io/FolioCatalog/** on GitHub Pages, separate from the
 folio and its staging, open to anyone with the link, no sign-in. Every push to `main`
 redeploys it within a minute. Pages stops if the repo goes private. (It was on Vercel until
 2026-09-25; that project is deleted, since every push stored a full copy against Vercel's free
