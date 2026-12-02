@@ -88,12 +88,18 @@ request left localhost.
 | starcount | `2024-07-09` | Figma: the Figma "Audiences _air" frame, built as one page | never | |
 | starcount | `2026-07-29` | Lite: the live page, as of 24 Sep 2026 | 29 Jul 2026 01:51 | live |
 
-## State Farm, OrbisPay
+## State Farm, OrbisPay, Trust Wallet
 
 | project | id | what | shipped | left the folio |
 |---|---|---|---|---|
-| statefarm | `figma` | Figma: the Figma "08 Statefarm _folio" frame, built as one page (notes in `source/NOTES.md`) | never | |
-| orbispay | `figma` | Figma: the Figma "07 Orbis _folio" frame, built as one page (notes in `source/NOTES.md`); its role dates are old material | never | |
+| statefarm | `figma-air` | Air: the Figma "statefarm _air" frame as code (~/Claude/StatefarmAir); role dates Mar 2024 - Apr 2024 | never | |
+| statefarm | `2026-11-30-short` | Clarus short: the first clarusac.com case page | 30 Nov 2026 | 1 Dec 2026 |
+| statefarm | `2026-12-01-clarus` | Clarus: the full clarusac.com case page | 1 Dec 2026 | live |
+| orbispay | `figma-air` | Air: the Figma "orbis _air" frame as live code (notes in `source/NOTES.md`); role dates Dec 2024 - Sep 2025 | never | |
+| orbispay | `2026-11-30-short` | Clarus short: the first clarusac.com case page | 30 Nov 2026 | 1 Dec 2026 |
+| orbispay | `2026-12-01-clarus` | Clarus: the full clarusac.com case page | 1 Dec 2026 | live |
+| trustwallet | `2026-11-30-short` | Clarus short: the first clarusac.com case page | 30 Nov 2026 | 1 Dec 2026 |
+| trustwallet | `2026-12-01-clarus` | Clarus: the full clarusac.com case page | 1 Dec 2026 | live |
 
 ## DONE
 

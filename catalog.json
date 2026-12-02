@@ -485,22 +485,6 @@
     "path": "versions/orbispay/2026-12-01-clarus/site/orbispay/index.html?v=076ad55a"
   },
   {
-    "project": "orbispay",
-    "id": "figma",
-    "name": "Figma",
-    "page": "site/index.html",
-    "width": 1920,
-    "shipped": null,
-    "until": null,
-    "made": null,
-    "source": {
-      "kind": "figma",
-      "figma": "https://www.figma.com/design/vuxWsaWnWsmnBNPMNA6D7R/07-Orbis-_folio?node-id=12-3755"
-    },
-    "note": "The Figma 07 Orbis _folio frame built as one page. Never on the live folio. Role dates set to the agreed Dec 2024 - Sep 2025 on 2026-12-02 (the frame said Jun 2020 - May 2021).",
-    "path": "versions/orbispay/figma/site/index.html?v=12aac0db"
-  },
-  {
     "project": "penfold",
     "id": "2020",
     "name": "Sqsp",
@@ -895,22 +879,6 @@
     },
     "note": "The full clarusac.com case page in the Clarus case design (ClarusCases kit), as live on 2 Dec 2026.",
     "path": "versions/statefarm/2026-12-01-clarus/site/state-farm/index.html?v=72e738c1"
-  },
-  {
-    "project": "statefarm",
-    "id": "figma",
-    "name": "Figma",
-    "page": "site/index.html",
-    "width": 1920,
-    "shipped": null,
-    "until": null,
-    "made": null,
-    "source": {
-      "kind": "figma",
-      "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=20-38979"
-    },
-    "note": "The Figma 08 Statefarm _folio frame built as one page. Never on the live folio. Role dates set to the agreed Mar 2024 - Apr 2024 on 2026-12-02 (the frame said Q2 2021).",
-    "path": "versions/statefarm/figma/site/index.html?v=37b0f35c"
   },
   {
     "project": "trustwallet",
