@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="49.4227" height="58.5707" viewBox="0 0 49.4227 58.5707" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="icon / 38 / advance / on">
+<g id="Mask" filter="url(#filter0_d_0_361)">
+<use xlink:href="#stroke0_0_361" fill="#5CD6D6"/>
+<mask id="stroke1_0_361" maskUnits="userSpaceOnUse" x="11.5164" y="11.5165" width="27" height="36" fill="black">
+<rect fill="white" x="11.5164" y="11.5165" width="27" height="36"/>
+<use xlink:href="#stroke0_0_361"/>
+</mask>
+<path d="M23.3564 46.0543C23.1827 46.0543 23.0073 46.0238 22.8351 45.9613C22.1765 45.722 21.7649 45.0634 21.8412 44.3668L23.0119 33.554H14.0406C13.4781 33.554 12.9613 33.2445 12.6961 32.7475C12.4308 32.2506 12.4613 31.65 12.7738 31.182L24.7986 13.1937C25.1888 12.6098 25.9266 12.3674 26.5867 12.6098C27.2468 12.8491 27.6569 13.5077 27.5806 14.2044L26.4099 25.0172H35.3827C35.9452 25.0172 36.462 25.3266 36.7272 25.8236C36.991 26.3205 36.962 26.9212 36.6495 27.3892L24.6232 45.3775C24.3351 45.8104 23.8534 46.0543 23.3564 46.0543" stroke-width="1.9256" stroke="white" mask="url(#stroke1_0_361)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_361" x="0" y="-2.98023e-07" width="49.4227" height="58.5707" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="5.7768"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.36 0 0 0 0 0.84 0 0 0 0 0.84 0 0 0 0.24 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_361"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_361" result="shape"/>
+</filter>
+<path id="stroke0_0_361" d="M23.3564 46.0543C23.1827 46.0543 23.0073 46.0238 22.8351 45.9613C22.1765 45.722 21.7649 45.0634 21.8412 44.3668L23.0119 33.554H14.0406C13.4781 33.554 12.9613 33.2445 12.6961 32.7475C12.4308 32.2506 12.4613 31.65 12.7738 31.182L24.7986 13.1937C25.1888 12.6098 25.9266 12.3674 26.5867 12.6098C27.2468 12.8491 27.6569 13.5077 27.5806 14.2044L26.4099 25.0172H35.3827C35.9452 25.0172 36.462 25.3266 36.7272 25.8236C36.991 26.3205 36.962 26.9212 36.6495 27.3892L24.6232 45.3775C24.3351 45.8104 23.8534 46.0543 23.3564 46.0543" fill-rule="evenodd" clip-rule="evenodd"/>
+</defs>
+</svg>

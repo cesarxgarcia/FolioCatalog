@@ -1,0 +1,15 @@
+{
+  "project": "orbispay",
+  "id": "figma-air",
+  "name": "Air",
+  "page": "site/index.html",
+  "width": 1920,
+  "shipped": null,
+  "until": null,
+  "made": "2026-12-01",
+  "source": {
+    "kind": "figma",
+    "figma": "https://www.figma.com/design/vuxWsaWnWsmnBNPMNA6D7R/07-Orbis-_folio?node-id=74-1282"
+  },
+  "note": "The Figma \"orbis _air\" frame built as live code (notes in source/NOTES.md), the base for the Clarus OrbisPay case. Never on a live site. Role dates set to the agreed Dec 2024 - Sep 2025 (the frame said Jun 2020 - May 2021)."
+}

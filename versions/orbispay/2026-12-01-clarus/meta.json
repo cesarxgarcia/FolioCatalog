@@ -1,0 +1,15 @@
+{
+  "project": "orbispay",
+  "id": "2026-12-01-clarus",
+  "name": "Clarus",
+  "page": "site/orbispay/index.html",
+  "width": 1440,
+  "shipped": "2026-12-01T22:10:30Z",
+  "until": null,
+  "made": null,
+  "source": {
+    "kind": "git",
+    "from": "Clarusac HEAD (orbispay/), clarusac.com/orbispay/"
+  },
+  "note": "The full clarusac.com case page in the Clarus case design (ClarusCases kit), as live on 2 Dec 2026."
+}

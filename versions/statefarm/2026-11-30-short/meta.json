@@ -1,0 +1,15 @@
+{
+  "project": "statefarm",
+  "id": "2026-11-30-short",
+  "name": "Clarus short",
+  "page": "site/state-farm/index.html",
+  "width": 1440,
+  "shipped": "2026-11-30T12:57:10Z",
+  "until": "2026-12-01T21:54:03Z",
+  "made": null,
+  "source": {
+    "kind": "git",
+    "from": "Clarusac fc7845b^ (state-farm/), clarusac.com/state-farm/"
+  },
+  "note": "The first clarusac.com case page: one short page, a hero and a few screens, from the site launch on 30 Nov 2026 until the full case page replaced it."
+}

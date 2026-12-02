@@ -195,7 +195,7 @@
       "committed": "2026-10-05T16:42:06+01:00"
     },
     "note": "The page as live on cesarxdesign.com after 5 October 2026: the five case studies on one styling (harmony.css), with that day's content changes. Stored from Portfolio c017d76.",
-    "path": "versions/confirmo/2026-10-05-live/site/confirmo/index.html?v=17b35fe9"
+    "path": "versions/confirmo/2026-10-05-live/site/confirmo/index.html?v=4a753bba"
   },
   {
     "project": "confirmo",
@@ -212,7 +212,7 @@
       "committed": "2026-10-06T10:56:45+01:00"
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
-    "path": "versions/confirmo/2026-10-06-heroes/site/confirmo/index.html?v=8823de4b"
+    "path": "versions/confirmo/2026-10-06-heroes/site/confirmo/index.html?v=4b9520f8"
   },
   {
     "project": "confirmo",
@@ -230,7 +230,7 @@
       "committed": "2026-10-14T09:07:33+01:00"
     },
     "note": "Live on cesarxdesign.com from 12 Oct 2026: the Journa page, the journalistic rewrite made for the Revolut submission, replaces the old case study; Confirmo leads the site order. Also live on cesargx.com (CXR) with the same content until CXR was retired. Phone and Try it fixes went live through 14 Oct; the page as stored is Portfolio 9909d01, live on 20 Oct 2026.",
-    "path": "versions/confirmo/2026-10-12-journa/site/confirmo/index.html?v=ac780a90"
+    "path": "versions/confirmo/2026-10-12-journa/site/confirmo/index.html?v=7c8b5e13"
   },
   {
     "project": "confirmo",
@@ -247,7 +247,7 @@
       "committed": "2026-11-19T09:06:58Z"
     },
     "note": "Live on cesarxdesign.com on 23 Nov 2026: the Journa page with the site-wide type change to Geist (4 Nov, Portfolio d8ae71a) and the hero's Live demo link made clickable again (19 Nov). The page as stored is Portfolio 9036026.",
-    "path": "versions/confirmo/2026-11-04-live/site/confirmo/index.html?v=e20191cc"
+    "path": "versions/confirmo/2026-11-04-live/site/confirmo/index.html?v=c03b5238"
   },
   {
     "project": "confirmo",
@@ -264,7 +264,7 @@
     },
     "note": "Shipped live on 24 Nov 2026 (Portfolio c7aade1), with the project order changed to Confirmo, Penfold, Cable, Mara, Starcount on the live site. Built as a copy of the live page (confirmo/2026-11-04-live) and tuned over five reads by the 45-crit squad, 23 Nov 2026: the hook is '4x payment success'; the $135M appears once, under the chart, on the $750M volume; chart bars are paired by market; v1 to v4 are shorter; 'Built with AI' and Proto sit after Common ground. Squad reports: Folio41/crits/runs.",
     "made": "2026-11-23T15:58:12+00:00",
-    "path": "versions/confirmo/2026-11-23-crit41/site/confirmo/index.html?v=d3186b04"
+    "path": "versions/confirmo/2026-11-23-crit41/site/confirmo/index.html?v=d3aafe79"
   },
   {
     "project": "confirmo",
@@ -281,7 +281,7 @@
       "built": "in a scratch clone of Portfolio (commit f39da9b there, not in Portfolio); nothing in Portfolio was changed"
     },
     "note": "Never shipped. The live Confirmo page rebuilt to be built exactly like Mara and Starcount, with every word, number, screen, chart value, link and section kept as it was. It loads the root case-shared.css and footer.css (no more forked copies); the section label, body text, quotes, subsection titles, closing line and the 56px rhythm between blocks are harmony's, as on the siblings; screen rows sit in the text column and are scaled to it by the siblings' own fit script; captions take Mara's caption type and the Before / After labels Starcount's row label; on phones the label is numbered (01 · SHIPPED), the hero is the siblings' 280px crop, sections carry no extra bottom air and the footer sits 16px in. The page CSS is three blocks in the head, none in the body; the 3.4MB of pictures and 0.9MB of fonts embedded in the phone screens are files now (confirmo/screens/), and the prototype script is proto.js: the page is 2.4MB (0.48MB gzipped) from 6.9MB (3.4MB). Every screen renders pixel for pixel as on the live page. One deliberate difference: the section labels keep their own case (v0.0, not V0.0).",
-    "path": "versions/confirmo/2026-11-26-unified/site/confirmo/index.html?v=dab91d05"
+    "path": "versions/confirmo/2026-11-26-unified/site/confirmo/index.html?v=00a13e93"
   },
   {
     "project": "done",
@@ -438,6 +438,54 @@
   },
   {
     "project": "orbispay",
+    "id": "2026-11-30-short",
+    "name": "Clarus short",
+    "page": "site/orbispay/index.html",
+    "width": 1440,
+    "shipped": "2026-11-30T12:57:10Z",
+    "until": "2026-12-01T22:10:30Z",
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac 0ae06f5^ (orbispay/), clarusac.com/orbispay/"
+    },
+    "note": "The first clarusac.com case page: one short page, a hero and a few screens, from the site launch on 30 Nov 2026 until the full case page replaced it.",
+    "path": "versions/orbispay/2026-11-30-short/site/orbispay/index.html?v=b1a61aea"
+  },
+  {
+    "project": "orbispay",
+    "id": "figma-air",
+    "name": "Air",
+    "page": "site/index.html",
+    "width": 1920,
+    "shipped": null,
+    "until": null,
+    "made": "2026-12-01",
+    "source": {
+      "kind": "figma",
+      "figma": "https://www.figma.com/design/vuxWsaWnWsmnBNPMNA6D7R/07-Orbis-_folio?node-id=74-1282"
+    },
+    "note": "The Figma \"orbis _air\" frame built as live code (notes in source/NOTES.md), the base for the Clarus OrbisPay case. Never on a live site. Role dates set to the agreed Dec 2024 - Sep 2025 (the frame said Jun 2020 - May 2021).",
+    "path": "versions/orbispay/figma-air/site/index.html?v=adc4370a"
+  },
+  {
+    "project": "orbispay",
+    "id": "2026-12-01-clarus",
+    "name": "Clarus",
+    "page": "site/orbispay/index.html",
+    "width": 1440,
+    "shipped": "2026-12-01T22:10:30Z",
+    "until": null,
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac HEAD (orbispay/), clarusac.com/orbispay/"
+    },
+    "note": "The full clarusac.com case page in the Clarus case design (ClarusCases kit), as live on 2 Dec 2026.",
+    "path": "versions/orbispay/2026-12-01-clarus/site/orbispay/index.html?v=076ad55a"
+  },
+  {
+    "project": "orbispay",
     "id": "figma",
     "name": "Figma",
     "page": "site/index.html",
@@ -449,8 +497,8 @@
       "kind": "figma",
       "figma": "https://www.figma.com/design/vuxWsaWnWsmnBNPMNA6D7R/07-Orbis-_folio?node-id=12-3755"
     },
-    "note": "The Figma 07 Orbis _folio frame built as one page. Never on the live folio. Its role dates (Jun 2020 - May 2021) are old material; the CV dates are the record.",
-    "path": "versions/orbispay/figma/site/index.html?v=ffe4d086"
+    "note": "The Figma 07 Orbis _folio frame built as one page. Never on the live folio. Role dates set to the agreed Dec 2024 - Sep 2025 on 2026-12-02 (the frame said Jun 2020 - May 2021).",
+    "path": "versions/orbispay/figma/site/index.html?v=12aac0db"
   },
   {
     "project": "penfold",
@@ -747,7 +795,7 @@
       "frame": "Audiences _air (94:129652), 14 sections"
     },
     "note": "The Figma frame Audiences _air built as one page with figma2code. All narrative text is live, including annotations and labels taken out of the renders; product screens, partner logos and the hero are Figma renders. Never on the live folio.",
-    "path": "versions/starcount/2024-07-09/site/index.html?v=3730e5de"
+    "path": "versions/starcount/2024-07-09/site/index.html?v=5d07d847"
   },
   {
     "project": "starcount",
@@ -781,7 +829,7 @@
       "committed": "2026-10-05T16:42:06+01:00"
     },
     "note": "The page as live on cesarxdesign.com after 5 October 2026: the five case studies on one styling (harmony.css), with that day's content changes. Stored from Portfolio c017d76.",
-    "path": "versions/starcount/2026-10-05-live/site/starcount/index.html?v=f25a682c"
+    "path": "versions/starcount/2026-10-05-live/site/starcount/index.html?v=b59e08dc"
   },
   {
     "project": "starcount",
@@ -798,7 +846,55 @@
       "committed": "2026-10-06T10:56:45+01:00"
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
-    "path": "versions/starcount/2026-10-06-heroes/site/starcount/index.html?v=7d8be5dd"
+    "path": "versions/starcount/2026-10-06-heroes/site/starcount/index.html?v=64e072ff"
+  },
+  {
+    "project": "statefarm",
+    "id": "2026-11-30-short",
+    "name": "Clarus short",
+    "page": "site/state-farm/index.html",
+    "width": 1440,
+    "shipped": "2026-11-30T12:57:10Z",
+    "until": "2026-12-01T21:54:03Z",
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac fc7845b^ (state-farm/), clarusac.com/state-farm/"
+    },
+    "note": "The first clarusac.com case page: one short page, a hero and a few screens, from the site launch on 30 Nov 2026 until the full case page replaced it.",
+    "path": "versions/statefarm/2026-11-30-short/site/state-farm/index.html?v=3142b1af"
+  },
+  {
+    "project": "statefarm",
+    "id": "figma-air",
+    "name": "Air",
+    "page": "site/index.html",
+    "width": 1920,
+    "shipped": null,
+    "until": null,
+    "made": "2026-12-01",
+    "source": {
+      "kind": "figma",
+      "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=68-15155"
+    },
+    "note": "The Figma \"statefarm _air\" frame built layer for layer as code (~/Claude/StatefarmAir), the base for the Clarus State Farm case. Never on a live site. Role dates set to the agreed Mar 2024 - Apr 2024 (the frame said Q2 2021).",
+    "path": "versions/statefarm/figma-air/site/index.html?v=7611cbe8"
+  },
+  {
+    "project": "statefarm",
+    "id": "2026-12-01-clarus",
+    "name": "Clarus",
+    "page": "site/state-farm/index.html",
+    "width": 1440,
+    "shipped": "2026-12-01T21:54:03Z",
+    "until": null,
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac HEAD (state-farm/), clarusac.com/state-farm/"
+    },
+    "note": "The full clarusac.com case page in the Clarus case design (ClarusCases kit), as live on 2 Dec 2026.",
+    "path": "versions/statefarm/2026-12-01-clarus/site/state-farm/index.html?v=72e738c1"
   },
   {
     "project": "statefarm",
@@ -813,7 +909,39 @@
       "kind": "figma",
       "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=20-38979"
     },
-    "note": "The Figma 08 Statefarm _folio frame built as one page. Never on the live folio.",
-    "path": "versions/statefarm/figma/site/index.html?v=6fc45373"
+    "note": "The Figma 08 Statefarm _folio frame built as one page. Never on the live folio. Role dates set to the agreed Mar 2024 - Apr 2024 on 2026-12-02 (the frame said Q2 2021).",
+    "path": "versions/statefarm/figma/site/index.html?v=37b0f35c"
+  },
+  {
+    "project": "trustwallet",
+    "id": "2026-11-30-short",
+    "name": "Clarus short",
+    "page": "site/trust-wallet/index.html",
+    "width": 1440,
+    "shipped": "2026-11-30T12:57:10Z",
+    "until": "2026-12-01T22:28:11Z",
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac 7ff2e49^ (trust-wallet/), clarusac.com/trust-wallet/"
+    },
+    "note": "The first clarusac.com case page: one short page, a hero and a few screens, from the site launch on 30 Nov 2026 until the full case page replaced it.",
+    "path": "versions/trustwallet/2026-11-30-short/site/trust-wallet/index.html?v=20ca4af0"
+  },
+  {
+    "project": "trustwallet",
+    "id": "2026-12-01-clarus",
+    "name": "Clarus",
+    "page": "site/trust-wallet/index.html",
+    "width": 1440,
+    "shipped": "2026-12-01T22:28:11Z",
+    "until": null,
+    "made": null,
+    "source": {
+      "kind": "git",
+      "from": "Clarusac HEAD (trust-wallet/), clarusac.com/trust-wallet/"
+    },
+    "note": "The full clarusac.com case page in the Clarus case design (ClarusCases kit), as live on 2 Dec 2026.",
+    "path": "versions/trustwallet/2026-12-01-clarus/site/trust-wallet/index.html?v=e6602310"
   }
 ]

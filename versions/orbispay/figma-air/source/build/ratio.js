@@ -1,0 +1,4 @@
+(()=>{const fams={'Roboto':'"Roboto"','Roboto Mono':'"Roboto Mono"','Helvetica Neue':'"Helvetica Neue"','Helvetica':'Helvetica','SF Pro Text':'"SF Pro Text"','SF Pro Display':'"SF Pro Display"','Montserrat':'"Montserrat"','Produkt':'"Produkt"','Publico Text':'"Publico Text"','Publico Headline':'"Publico Headline"'};const out={};
+for(const [k,f] of Object.entries(fams)){const d=document.createElement('div');d.style.cssText=`position:absolute;font-family:${f},"Adobe Blank";font-size:1000px;line-height:normal;white-space:nowrap`;d.textContent='Hxg';document.body.appendChild(d);
+const d2=document.createElement('div');d2.style.cssText=`position:absolute;font-family:"Adobe Blank",monospace;font-size:1000px;line-height:normal;white-space:nowrap`;d2.textContent='Hxg';document.body.appendChild(d2);
+out[k]=[d.getBoundingClientRect().height/1000,d.getBoundingClientRect().width,d2.getBoundingClientRect().width];d.remove();d2.remove()}return out})()

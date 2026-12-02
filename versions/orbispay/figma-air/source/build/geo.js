@@ -1,0 +1,3 @@
+(()=>{const out={};document.querySelectorAll('[data-node-id]').forEach(e=>{const id=e.dataset.nodeId;if(id[0]==='I')return;
+const cs=getComputedStyle(e);if(cs.display==='contents')return;const r0=e.getBoundingClientRect();const mt=parseFloat(cs.marginTop)||0,mb=parseFloat(cs.marginBottom)||0;const off=(mt&&mt===-mb)?mt:0;const r={left:r0.left,top:r0.top-off,width:r0.width,height:r0.height};
+(out[id]=out[id]||[]).push([+(r.left+scrollX).toFixed(2),+(r.top+scrollY).toFixed(2),+r.width.toFixed(2),+r.height.toFixed(2),e.tagName,(e.className.match(/\S+/g)||[]).length,cs.fontFamily.slice(0,14)+' '+cs.fontSize+' lh'+cs.lineHeight])});return out})()

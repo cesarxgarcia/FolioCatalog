@@ -1,0 +1,15 @@
+{
+  "project": "statefarm",
+  "id": "figma-air",
+  "name": "Air",
+  "page": "site/index.html",
+  "width": 1920,
+  "shipped": null,
+  "until": null,
+  "made": "2026-12-01",
+  "source": {
+    "kind": "figma",
+    "figma": "https://www.figma.com/design/wRYgmTAAqr8jsfPKx6n1UV/08-Statefarm-_folio?node-id=68-15155"
+  },
+  "note": "The Figma \"statefarm _air\" frame built layer for layer as code (~/Claude/StatefarmAir), the base for the Clarus State Farm case. Never on a live site. Role dates set to the agreed Mar 2024 - Apr 2024 (the frame said Q2 2021)."
+}

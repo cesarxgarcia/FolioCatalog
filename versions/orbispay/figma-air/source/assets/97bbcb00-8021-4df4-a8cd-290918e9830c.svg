@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="36.5874" height="36.5874" viewBox="0 0 36.5874 36.5874" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon / 38 / userProfile / off">
+<g id="Vector" filter="url(#filter0_i_0_398)">
+<path d="M18.2935 16.7699C21.6565 16.7699 24.3914 14.035 24.3914 10.672C24.3914 7.30897 21.6565 4.57406 18.2935 4.57406C14.9305 4.57406 12.1956 7.30897 12.1956 10.672C12.1956 14.035 14.9305 16.7699 18.2935 16.7699Z" fill-rule="evenodd" clip-rule="evenodd" fill="#DEDEDE"/>
+<path d="M27.4404 32.0146C28.2834 32.0146 28.9649 31.3316 28.9649 30.4901C28.9649 24.6057 24.1765 19.8188 18.2935 19.8188C12.4106 19.8188 7.62219 24.6057 7.62219 30.4901C7.62219 31.3316 8.30363 32.0146 9.14667 32.0146H27.4404Z" fill-rule="evenodd" clip-rule="evenodd" fill="#DEDEDE"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_398" x="7.62219" y="4.57406" width="21.3427" height="29.3662" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.92565"/>
+<feGaussianBlur stdDeviation="1.44424"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.18 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_398"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,2 @@
+(()=>{const e=document.querySelector('[data-node-id="74:1469"]');const cs=getComputedStyle(e);const a=getComputedStyle(e,'::after');const r=e.getBoundingClientRect();
+return {rect:[r.left,r.top+scrollY,r.width,r.height],bg:cs.backgroundColor,cls:e.className,after:{content:a.content,pad:a.padding,bg:a.backgroundColor,mask:a.webkitMaskImage||a.maskImage,comp:a.maskComposite,pos:a.position,inset:a.inset,w:a.width,h:a.height},sw:cs.getPropertyValue('--sw'),sc:cs.getPropertyValue('--sc'),op:cs.opacity,parentOp:getComputedStyle(e.parentElement).opacity}})()

@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="306" height="78" viewBox="0 0 306 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="component / progressBar">
+<rect id="BG" width="306" height="78" fill="#F0F0F0"/>
+<path id="progress" d="M0 0H306V78H0V0Z" fill="#5CD6D6"/>
+</g>
+</svg>

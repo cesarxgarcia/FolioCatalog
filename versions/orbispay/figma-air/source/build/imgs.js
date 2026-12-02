@@ -1,0 +1,2 @@
+(()=>{const out=[];document.querySelectorAll('img[data-nw]').forEach(i=>{const cs=getComputedStyle(i);let w=parseFloat(cs.width),h=parseFloat(cs.height);const nw=+i.dataset.nw,nh=+i.dataset.nh;
+if(Math.abs(w-nw)>0.35||Math.abs(h-nh)>0.35){let p=i.closest('[data-node-id]');const r=i.getBoundingClientRect();out.push([p?p.dataset.nodeId:'',p?(p.dataset.name||'').slice(0,18):'',+w.toFixed(2),+h.toFixed(2),nw,nh,Math.round(r.left),Math.round(r.top+scrollY)])}});return out})()
