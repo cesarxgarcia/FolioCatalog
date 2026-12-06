@@ -153,7 +153,7 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-10-12T01:45:30+01:00",
-    "until": null,
+    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "9909d01",
@@ -162,6 +162,24 @@
     },
     "note": "Live on cesarxdesign.com from 12 Oct 2026: the Journa page, Cable's copy pass for the Revolut submission (what I did first, the reason after). Also live on cesargx.com (CXR) with the same content until CXR was retired. The page as stored is Portfolio 9909d01, live on 20 Oct 2026.",
     "path": "versions/cable/2026-10-12-journa/site/cable/index.html?v=3f79949b"
+  },
+  {
+    "project": "cable",
+    "id": "2026-12-06-v14",
+    "name": "v14",
+    "order": 4,
+    "page": "site/cable/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T18:40:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "f986381",
+      "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+      "committed": "2026-12-06T18:40:35Z"
+    },
+    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "path": "versions/cable/2026-12-06-v14/site/cable/index.html?v=3c09edff"
   },
   {
     "project": "confirmo",
@@ -256,7 +274,7 @@
     "page": "site/confirmo/index.html",
     "width": 1440,
     "shipped": "2026-11-24T00:38:53Z",
-    "until": null,
+    "until": "2026-12-06T18:29:44Z",
     "source": {
       "kind": "catalog",
       "from": "confirmo/2026-11-04-live",
@@ -282,6 +300,24 @@
     },
     "note": "Never shipped. The live Confirmo page rebuilt to be built exactly like Mara and Starcount, with every word, number, screen, chart value, link and section kept as it was. It loads the root case-shared.css and footer.css (no more forked copies); the section label, body text, quotes, subsection titles, closing line and the 56px rhythm between blocks are harmony's, as on the siblings; screen rows sit in the text column and are scaled to it by the siblings' own fit script; captions take Mara's caption type and the Before / After labels Starcount's row label; on phones the label is numbered (01 · SHIPPED), the hero is the siblings' 280px crop, sections carry no extra bottom air and the footer sits 16px in. The page CSS is three blocks in the head, none in the body; the 3.4MB of pictures and 0.9MB of fonts embedded in the phone screens are files now (confirmo/screens/), and the prototype script is proto.js: the page is 2.4MB (0.48MB gzipped) from 6.9MB (3.4MB). Every screen renders pixel for pixel as on the live page. One deliberate difference: the section labels keep their own case (v0.0, not V0.0).",
     "path": "versions/confirmo/2026-11-26-unified/site/confirmo/index.html?v=00a13e93"
+  },
+  {
+    "project": "confirmo",
+    "id": "2026-12-06-v14",
+    "name": "v14",
+    "order": 1,
+    "page": "site/confirmo/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T18:29:44Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "f986381",
+      "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+      "committed": "2026-12-06T18:40:35Z"
+    },
+    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "path": "versions/confirmo/2026-12-06-v14/site/confirmo/index.html?v=fabe2093"
   },
   {
     "project": "done",
@@ -426,7 +462,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:45:40+01:00",
-    "until": null,
+    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -435,6 +471,24 @@
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
     "path": "versions/mara/2026-10-06-heroes/site/mara/index.html?v=a8251250"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-06-v14",
+    "name": "v14",
+    "order": 3,
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T18:40:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "f986381",
+      "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+      "committed": "2026-12-06T18:40:35Z"
+    },
+    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "path": "versions/mara/2026-12-06-v14/site/mara/index.html?v=ec9044f4"
   },
   {
     "project": "orbispay",
@@ -720,7 +774,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:54:10+01:00",
-    "until": null,
+    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -729,6 +783,24 @@
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
     "path": "versions/penfold/2026-10-06-heroes/site/penfold/index.html?v=13a67c5f"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-06-v14",
+    "name": "v14",
+    "order": 2,
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T18:40:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "f986381",
+      "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+      "committed": "2026-12-06T18:40:35Z"
+    },
+    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "path": "versions/penfold/2026-12-06-v14/site/penfold/index.html?v=0d371379"
   },
   {
     "project": "starcount",
@@ -822,7 +894,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:45:40+01:00",
-    "until": null,
+    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -831,6 +903,24 @@
     },
     "note": "Live on cesarxdesign.com from 6 Oct 2026: a hero image on all five pages, their logos on one rule (65 from the left, 20px letters, centred 114 down on the 1200x600 hero); every lede in two tones; greys, small labels and spacing on one system. First parts went live 2026-10-06T10:17:48+01:00; the page as stored is Portfolio 072b564.",
     "path": "versions/starcount/2026-10-06-heroes/site/starcount/index.html?v=64e072ff"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-06-v14",
+    "name": "v14",
+    "order": 5,
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T18:40:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "f986381",
+      "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+      "committed": "2026-12-06T18:40:35Z"
+    },
+    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "path": "versions/starcount/2026-12-06-v14/site/starcount/index.html?v=cbf6b379"
   },
   {
     "project": "statefarm",

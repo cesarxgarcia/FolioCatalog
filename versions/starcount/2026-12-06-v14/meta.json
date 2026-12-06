@@ -1,0 +1,17 @@
+{
+  "project": "starcount",
+  "id": "2026-12-06-v14",
+  "name": "v14",
+  "order": 5,
+  "page": "site/starcount/index.html",
+  "width": 1440,
+  "shipped": "2026-12-06T18:40:35Z",
+  "until": null,
+  "source": {
+    "kind": "portfolio",
+    "ref": "f986381",
+    "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
+    "committed": "2026-12-06T18:40:35Z"
+  },
+  "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent."
+}
