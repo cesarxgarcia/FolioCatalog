@@ -1,0 +1,17 @@
+{
+  "project": "mara",
+  "id": "2026-12-06-live14",
+  "name": "v14 (live redone)",
+  "order": 3,
+  "page": "site/mara/index.html",
+  "width": 1440,
+  "shipped": "2026-12-06T23:38:29Z",
+  "until": null,
+  "source": {
+    "kind": "portfolio",
+    "ref": "e708115",
+    "commit": "e708115fee152c882b482b2086dea2f07d6fa692",
+    "committed": "2026-12-06T23:38:29Z"
+  },
+  "note": "The live page redone in Confirmo v14's design: Susie's copy with the quotes and annotations folded into the text blocks, Adolf's layout, the cxg topnav, Time well spent."
+}
