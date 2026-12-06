@@ -846,7 +846,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-06T23:38:29Z",
-    "until": null,
+    "until": "2026-12-06T23:49:18Z",
     "source": {
       "kind": "portfolio",
       "ref": "e708115",
@@ -855,6 +855,24 @@
     },
     "note": "The live page redone in Confirmo v14's design: Susie's copy with the quotes and annotations folded into the text blocks, Adolf's layout, the cxg topnav, Time well spent.",
     "path": "versions/penfold/2026-12-06-live14/site/penfold/index.html?v=99e75d55"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-06-live14b",
+    "name": "live14.1",
+    "order": 2,
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-06T23:49:18Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "b138f28",
+      "commit": "b138f28a81e227df35f61fcc298dbf1f0d8970a3",
+      "committed": "2026-12-06T23:49:18Z"
+    },
+    "note": "Reviews as 3 fixed cards (no carousel); Day 1 sketches without background, on the panel colour.",
+    "path": "versions/penfold/2026-12-06-live14b/site/penfold/index.html?v=81f70f1b"
   },
   {
     "project": "starcount",

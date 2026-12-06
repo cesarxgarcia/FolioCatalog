@@ -1,0 +1,17 @@
+{
+  "project": "penfold",
+  "id": "2026-12-06-live14b",
+  "name": "live14.1",
+  "order": 2,
+  "page": "site/penfold/index.html",
+  "width": 1440,
+  "shipped": "2026-12-06T23:49:18Z",
+  "until": null,
+  "source": {
+    "kind": "portfolio",
+    "ref": "b138f28",
+    "commit": "b138f28a81e227df35f61fcc298dbf1f0d8970a3",
+    "committed": "2026-12-06T23:49:18Z"
+  },
+  "note": "Reviews as 3 fixed cards (no carousel); Day 1 sketches without background, on the panel colour."
+}
