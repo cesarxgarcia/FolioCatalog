@@ -153,7 +153,6 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-10-12T01:45:30+01:00",
-    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "9909d01",
@@ -171,14 +170,14 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-12-06T18:40:35Z",
-    "until": null,
+    "until": "2026-12-06T23:11:19Z",
     "source": {
       "kind": "portfolio",
       "ref": "f986381",
       "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
       "committed": "2026-12-06T18:40:35Z"
     },
-    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "note": "Shipped by mistake (a CxgCases draft, not the live page redone) and taken down the same day.",
     "path": "versions/cable/2026-12-06-v14/site/cable/index.html?v=3c09edff"
   },
   {
@@ -462,7 +461,6 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:45:40+01:00",
-    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -480,14 +478,14 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-06T18:40:35Z",
-    "until": null,
+    "until": "2026-12-06T23:11:19Z",
     "source": {
       "kind": "portfolio",
       "ref": "f986381",
       "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
       "committed": "2026-12-06T18:40:35Z"
     },
-    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "note": "Shipped by mistake (a CxgCases draft, not the live page redone) and taken down the same day.",
     "path": "versions/mara/2026-12-06-v14/site/mara/index.html?v=ec9044f4"
   },
   {
@@ -774,7 +772,6 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:54:10+01:00",
-    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -792,14 +789,14 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-06T18:40:35Z",
-    "until": null,
+    "until": "2026-12-06T23:11:19Z",
     "source": {
       "kind": "portfolio",
       "ref": "f986381",
       "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
       "committed": "2026-12-06T18:40:35Z"
     },
-    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "note": "Shipped by mistake (a CxgCases draft, not the live page redone) and taken down the same day.",
     "path": "versions/penfold/2026-12-06-v14/site/penfold/index.html?v=0d371379"
   },
   {
@@ -894,7 +891,6 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-10-06T10:45:40+01:00",
-    "until": "2026-12-06T18:40:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "072b564",
@@ -912,14 +908,14 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-06T18:40:35Z",
-    "until": null,
+    "until": "2026-12-06T23:11:19Z",
     "source": {
       "kind": "portfolio",
       "ref": "f986381",
       "commit": "f986381623cb72286824d0473f73125c9cd5d56c",
       "committed": "2026-12-06T18:40:35Z"
     },
-    "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
+    "note": "Shipped by mistake (a CxgCases draft, not the live page redone) and taken down the same day.",
     "path": "versions/starcount/2026-12-06-v14/site/starcount/index.html?v=cbf6b379"
   },
   {
