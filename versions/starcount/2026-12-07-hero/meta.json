@@ -1,0 +1,16 @@
+{
+  "project": "starcount",
+  "id": "2026-12-07-hero",
+  "name": "panel hero",
+  "page": "site/starcount/index.html",
+  "width": 1440,
+  "shipped": "2026-12-07T14:07:35Z",
+  "until": null,
+  "source": {
+    "kind": "portfolio",
+    "ref": "e73a75c",
+    "commit": "e73a75cf97e69c8b9c8032a9429f1d2cc5c945e3",
+    "committed": "2026-12-07T14:06:57Z"
+  },
+  "note": ""
+}

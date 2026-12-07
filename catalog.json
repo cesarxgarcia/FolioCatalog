@@ -240,7 +240,7 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": null,
+    "until": "2026-12-07T14:07:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -249,6 +249,23 @@
     },
     "note": "",
     "path": "versions/cable/2026-12-07-mark3/site/cable/index.html?v=c54c26b5"
+  },
+  {
+    "project": "cable",
+    "id": "2026-12-07-hero",
+    "name": "panel hero",
+    "page": "site/cable/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:07:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "e73a75c",
+      "commit": "e73a75cf97e69c8b9c8032a9429f1d2cc5c945e3",
+      "committed": "2026-12-07T14:06:57Z"
+    },
+    "note": "",
+    "path": "versions/cable/2026-12-07-hero/site/cable/index.html?v=67b79131"
   },
   {
     "project": "confirmo",
@@ -669,7 +686,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": null,
+    "until": "2026-12-07T14:07:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -678,6 +695,23 @@
     },
     "note": "",
     "path": "versions/mara/2026-12-07-mark3/site/mara/index.html?v=cca9182e"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-07-hero",
+    "name": "panel hero",
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:07:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "e73a75c",
+      "commit": "e73a75cf97e69c8b9c8032a9429f1d2cc5c945e3",
+      "committed": "2026-12-07T14:06:57Z"
+    },
+    "note": "",
+    "path": "versions/mara/2026-12-07-hero/site/mara/index.html?v=6c69b254"
   },
   {
     "project": "orbispay",
@@ -1068,7 +1102,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": null,
+    "until": "2026-12-07T14:07:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -1077,6 +1111,23 @@
     },
     "note": "",
     "path": "versions/penfold/2026-12-07-mark3/site/penfold/index.html?v=ccfb4c99"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-07-hero",
+    "name": "panel hero",
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:07:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "e73a75c",
+      "commit": "e73a75cf97e69c8b9c8032a9429f1d2cc5c945e3",
+      "committed": "2026-12-07T14:06:57Z"
+    },
+    "note": "",
+    "path": "versions/penfold/2026-12-07-hero/site/penfold/index.html?v=a309161c"
   },
   {
     "project": "starcount",
@@ -1257,7 +1308,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": null,
+    "until": "2026-12-07T14:07:35Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -1266,6 +1317,23 @@
     },
     "note": "",
     "path": "versions/starcount/2026-12-07-mark3/site/starcount/index.html?v=cf310517"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-07-hero",
+    "name": "panel hero",
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:07:35Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "e73a75c",
+      "commit": "e73a75cf97e69c8b9c8032a9429f1d2cc5c945e3",
+      "committed": "2026-12-07T14:06:57Z"
+    },
+    "note": "",
+    "path": "versions/starcount/2026-12-07-hero/site/starcount/index.html?v=c0ae3959"
   },
   {
     "project": "statefarm",
