@@ -189,7 +189,7 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-12-06T23:31:35Z",
-    "until": null,
+    "until": "2026-12-07T13:40:16Z",
     "source": {
       "kind": "portfolio",
       "ref": "e708115",
@@ -198,6 +198,23 @@
     },
     "note": "The live page redone in Confirmo v14's design: Susie's copy with the quotes and annotations folded into the text blocks, Adolf's layout, the cxg topnav, Time well spent.",
     "path": "versions/cable/2026-12-06-live14/site/cable/index.html?v=bcbfd146"
+  },
+  {
+    "project": "cable",
+    "id": "2026-12-07-mark",
+    "name": "accent bar",
+    "page": "site/cable/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:40:16Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "9a4a43c",
+      "commit": "9a4a43cad2d0d96d30a8b3c4a3d04ff4cb0e176f",
+      "committed": "2026-12-07T13:38:30Z"
+    },
+    "note": "",
+    "path": "versions/cable/2026-12-07-mark/site/cable/index.html?v=453a6069"
   },
   {
     "project": "confirmo",
@@ -327,7 +344,7 @@
     "page": "site/confirmo/index.html",
     "width": 1440,
     "shipped": "2026-12-06T18:29:44Z",
-    "until": null,
+    "until": "2026-12-07T13:40:16Z",
     "source": {
       "kind": "portfolio",
       "ref": "f986381",
@@ -336,6 +353,23 @@
     },
     "note": "The v14 layout on every cxg case: Confirmo v14's air and Geist type, Cindy's copy, Calipso's tidy, the cxg topnav (order C P M Cab SC), hero fact Time well spent.",
     "path": "versions/confirmo/2026-12-06-v14/site/confirmo/index.html?v=fabe2093"
+  },
+  {
+    "project": "confirmo",
+    "id": "2026-12-07-mark",
+    "name": "accent bar",
+    "page": "site/confirmo/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:40:16Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "9a4a43c",
+      "commit": "9a4a43cad2d0d96d30a8b3c4a3d04ff4cb0e176f",
+      "committed": "2026-12-07T13:38:30Z"
+    },
+    "note": "",
+    "path": "versions/confirmo/2026-12-07-mark/site/confirmo/index.html?v=6629c2b2"
   },
   {
     "project": "done",
@@ -516,7 +550,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-06T23:38:29Z",
-    "until": null,
+    "until": "2026-12-07T13:40:16Z",
     "source": {
       "kind": "portfolio",
       "ref": "e708115",
@@ -525,6 +559,23 @@
     },
     "note": "The live page redone in Confirmo v14's design: Susie's copy with the quotes and annotations folded into the text blocks, Adolf's layout, the cxg topnav, Time well spent.",
     "path": "versions/mara/2026-12-06-live14/site/mara/index.html?v=50ef6b85"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-07-mark",
+    "name": "accent bar",
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:40:16Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "9a4a43c",
+      "commit": "9a4a43cad2d0d96d30a8b3c4a3d04ff4cb0e176f",
+      "committed": "2026-12-07T13:38:30Z"
+    },
+    "note": "",
+    "path": "versions/mara/2026-12-07-mark/site/mara/index.html?v=ec9479f9"
   },
   {
     "project": "orbispay",
@@ -864,7 +915,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-06T23:49:18Z",
-    "until": null,
+    "until": "2026-12-07T13:40:16Z",
     "source": {
       "kind": "portfolio",
       "ref": "b138f28",
@@ -873,6 +924,23 @@
     },
     "note": "Reviews as 3 fixed cards (no carousel); Day 1 sketches without background, on the panel colour.",
     "path": "versions/penfold/2026-12-06-live14b/site/penfold/index.html?v=81f70f1b"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-07-mark",
+    "name": "accent bar",
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:40:16Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "9a4a43c",
+      "commit": "9a4a43cad2d0d96d30a8b3c4a3d04ff4cb0e176f",
+      "committed": "2026-12-07T13:38:30Z"
+    },
+    "note": "",
+    "path": "versions/penfold/2026-12-07-mark/site/penfold/index.html?v=10be6af5"
   },
   {
     "project": "starcount",
@@ -1002,7 +1070,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-06T23:35:20Z",
-    "until": null,
+    "until": "2026-12-07T13:40:16Z",
     "source": {
       "kind": "portfolio",
       "ref": "e708115",
@@ -1011,6 +1079,23 @@
     },
     "note": "The live page redone in Confirmo v14's design: Susie's copy with the quotes and annotations folded into the text blocks, Adolf's layout, the cxg topnav, Time well spent.",
     "path": "versions/starcount/2026-12-06-live14/site/starcount/index.html?v=280df4f2"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-07-mark",
+    "name": "accent bar",
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:40:16Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "9a4a43c",
+      "commit": "9a4a43cad2d0d96d30a8b3c4a3d04ff4cb0e176f",
+      "committed": "2026-12-07T13:38:30Z"
+    },
+    "note": "",
+    "path": "versions/starcount/2026-12-07-mark/site/starcount/index.html?v=99941b36"
   },
   {
     "project": "statefarm",
