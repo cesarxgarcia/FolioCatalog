@@ -223,7 +223,7 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:51:31Z",
-    "until": null,
+    "until": "2026-12-07T13:58:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "b7130b5",
@@ -232,6 +232,23 @@
     },
     "note": "",
     "path": "versions/cable/2026-12-07-mark2/site/cable/index.html?v=6a69d1fc"
+  },
+  {
+    "project": "cable",
+    "id": "2026-12-07-mark3",
+    "name": "accent bar 7px",
+    "page": "site/cable/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:58:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "d4d9afe",
+      "commit": "d4d9afe40b7025d9dceb1b7c559305b8c38dfba7",
+      "committed": "2026-12-07T13:58:03Z"
+    },
+    "note": "",
+    "path": "versions/cable/2026-12-07-mark3/site/cable/index.html?v=c54c26b5"
   },
   {
     "project": "confirmo",
@@ -395,7 +412,7 @@
     "page": "site/confirmo/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:51:31Z",
-    "until": null,
+    "until": "2026-12-07T13:58:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "b7130b5",
@@ -404,6 +421,23 @@
     },
     "note": "",
     "path": "versions/confirmo/2026-12-07-mark2/site/confirmo/index.html?v=953823d9"
+  },
+  {
+    "project": "confirmo",
+    "id": "2026-12-07-mark3",
+    "name": "accent bar 7px",
+    "page": "site/confirmo/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:58:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "d4d9afe",
+      "commit": "d4d9afe40b7025d9dceb1b7c559305b8c38dfba7",
+      "committed": "2026-12-07T13:58:03Z"
+    },
+    "note": "",
+    "path": "versions/confirmo/2026-12-07-mark3/site/confirmo/index.html?v=90eadf48"
   },
   {
     "project": "done",
@@ -618,7 +652,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:51:31Z",
-    "until": null,
+    "until": "2026-12-07T13:58:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "b7130b5",
@@ -627,6 +661,23 @@
     },
     "note": "",
     "path": "versions/mara/2026-12-07-mark2/site/mara/index.html?v=4b321a10"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-07-mark3",
+    "name": "accent bar 7px",
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:58:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "d4d9afe",
+      "commit": "d4d9afe40b7025d9dceb1b7c559305b8c38dfba7",
+      "committed": "2026-12-07T13:58:03Z"
+    },
+    "note": "",
+    "path": "versions/mara/2026-12-07-mark3/site/mara/index.html?v=cca9182e"
   },
   {
     "project": "orbispay",
@@ -1000,7 +1051,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:51:31Z",
-    "until": null,
+    "until": "2026-12-07T13:58:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "b7130b5",
@@ -1009,6 +1060,23 @@
     },
     "note": "",
     "path": "versions/penfold/2026-12-07-mark2/site/penfold/index.html?v=c31ad782"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-07-mark3",
+    "name": "accent bar 7px",
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:58:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "d4d9afe",
+      "commit": "d4d9afe40b7025d9dceb1b7c559305b8c38dfba7",
+      "committed": "2026-12-07T13:58:03Z"
+    },
+    "note": "",
+    "path": "versions/penfold/2026-12-07-mark3/site/penfold/index.html?v=ccfb4c99"
   },
   {
     "project": "starcount",
@@ -1172,7 +1240,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:51:31Z",
-    "until": null,
+    "until": "2026-12-07T13:58:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "b7130b5",
@@ -1181,6 +1249,23 @@
     },
     "note": "",
     "path": "versions/starcount/2026-12-07-mark2/site/starcount/index.html?v=62fbd6fd"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-07-mark3",
+    "name": "accent bar 7px",
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T13:58:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "d4d9afe",
+      "commit": "d4d9afe40b7025d9dceb1b7c559305b8c38dfba7",
+      "committed": "2026-12-07T13:58:03Z"
+    },
+    "note": "",
+    "path": "versions/starcount/2026-12-07-mark3/site/starcount/index.html?v=cf310517"
   },
   {
     "project": "statefarm",
