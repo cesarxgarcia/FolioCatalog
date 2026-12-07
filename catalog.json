@@ -703,7 +703,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:07:35Z",
-    "until": null,
+    "until": "2026-12-07T14:19:28Z",
     "source": {
       "kind": "portfolio",
       "ref": "e73a75c",
@@ -712,6 +712,23 @@
     },
     "note": "",
     "path": "versions/mara/2026-12-07-hero/site/mara/index.html?v=6c69b254"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-07-sharp",
+    "name": "sharp screens",
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:19:28Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "853702d",
+      "commit": "853702dc1cb49ad6b2f941e0b4ec0c263bb1f59e",
+      "committed": "2026-12-07T14:19:03Z"
+    },
+    "note": "",
+    "path": "versions/mara/2026-12-07-sharp/site/mara/index.html?v=6c69b254"
   },
   {
     "project": "orbispay",
@@ -1119,7 +1136,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:07:35Z",
-    "until": null,
+    "until": "2026-12-07T14:19:28Z",
     "source": {
       "kind": "portfolio",
       "ref": "e73a75c",
@@ -1128,6 +1145,23 @@
     },
     "note": "",
     "path": "versions/penfold/2026-12-07-hero/site/penfold/index.html?v=a309161c"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-07-sharp",
+    "name": "sharp screens",
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:19:28Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "853702d",
+      "commit": "853702dc1cb49ad6b2f941e0b4ec0c263bb1f59e",
+      "committed": "2026-12-07T14:19:03Z"
+    },
+    "note": "",
+    "path": "versions/penfold/2026-12-07-sharp/site/penfold/index.html?v=613a0c1b"
   },
   {
     "project": "starcount",
@@ -1325,7 +1359,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:07:35Z",
-    "until": null,
+    "until": "2026-12-07T14:19:28Z",
     "source": {
       "kind": "portfolio",
       "ref": "e73a75c",
@@ -1334,6 +1368,23 @@
     },
     "note": "",
     "path": "versions/starcount/2026-12-07-hero/site/starcount/index.html?v=c0ae3959"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-07-sharp",
+    "name": "sharp screens",
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T14:19:28Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "853702d",
+      "commit": "853702dc1cb49ad6b2f941e0b4ec0c263bb1f59e",
+      "committed": "2026-12-07T14:19:03Z"
+    },
+    "note": "",
+    "path": "versions/starcount/2026-12-07-sharp/site/starcount/index.html?v=0d735854"
   },
   {
     "project": "statefarm",
