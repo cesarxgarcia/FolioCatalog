@@ -1,0 +1,16 @@
+{
+  "project": "starcount",
+  "id": "2026-12-07-navx",
+  "name": "home bar",
+  "page": "site/starcount/index.html",
+  "width": 1440,
+  "shipped": "2026-12-07T18:19:30Z",
+  "until": null,
+  "source": {
+    "kind": "portfolio",
+    "ref": "365e780",
+    "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+    "committed": "2026-12-07T18:18:52Z"
+  },
+  "note": ""
+}

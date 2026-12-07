@@ -240,7 +240,7 @@
     "page": "site/cable/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": "2026-12-07T14:07:35Z",
+    "until": "2026-12-07T18:19:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -266,6 +266,23 @@
     },
     "note": "",
     "path": "versions/cable/2026-12-07-hero/site/cable/index.html?v=67b79131"
+  },
+  {
+    "project": "cable",
+    "id": "2026-12-07-navx",
+    "name": "home bar",
+    "page": "site/cable/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T18:19:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "365e780",
+      "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+      "committed": "2026-12-07T18:18:52Z"
+    },
+    "note": "",
+    "path": "versions/cable/2026-12-07-navx/site/cable/index.html?v=d3aeca41"
   },
   {
     "project": "confirmo",
@@ -446,7 +463,7 @@
     "page": "site/confirmo/index.html",
     "width": 1440,
     "shipped": "2026-12-07T13:58:30Z",
-    "until": null,
+    "until": "2026-12-07T18:19:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "d4d9afe",
@@ -455,6 +472,23 @@
     },
     "note": "",
     "path": "versions/confirmo/2026-12-07-mark3/site/confirmo/index.html?v=90eadf48"
+  },
+  {
+    "project": "confirmo",
+    "id": "2026-12-07-navx",
+    "name": "home bar",
+    "page": "site/confirmo/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T18:19:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "365e780",
+      "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+      "committed": "2026-12-07T18:18:52Z"
+    },
+    "note": "",
+    "path": "versions/confirmo/2026-12-07-navx/site/confirmo/index.html?v=4ea49530"
   },
   {
     "project": "done",
@@ -720,7 +754,7 @@
     "page": "site/mara/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:19:28Z",
-    "until": null,
+    "until": "2026-12-07T18:19:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "853702d",
@@ -729,6 +763,23 @@
     },
     "note": "",
     "path": "versions/mara/2026-12-07-sharp/site/mara/index.html?v=6c69b254"
+  },
+  {
+    "project": "mara",
+    "id": "2026-12-07-navx",
+    "name": "home bar",
+    "page": "site/mara/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T18:19:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "365e780",
+      "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+      "committed": "2026-12-07T18:18:52Z"
+    },
+    "note": "",
+    "path": "versions/mara/2026-12-07-navx/site/mara/index.html?v=07dc0218"
   },
   {
     "project": "orbispay",
@@ -1153,7 +1204,7 @@
     "page": "site/penfold/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:19:28Z",
-    "until": null,
+    "until": "2026-12-07T18:19:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "853702d",
@@ -1162,6 +1213,23 @@
     },
     "note": "",
     "path": "versions/penfold/2026-12-07-sharp/site/penfold/index.html?v=613a0c1b"
+  },
+  {
+    "project": "penfold",
+    "id": "2026-12-07-navx",
+    "name": "home bar",
+    "page": "site/penfold/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T18:19:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "365e780",
+      "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+      "committed": "2026-12-07T18:18:52Z"
+    },
+    "note": "",
+    "path": "versions/penfold/2026-12-07-navx/site/penfold/index.html?v=f5e53297"
   },
   {
     "project": "starcount",
@@ -1376,7 +1444,7 @@
     "page": "site/starcount/index.html",
     "width": 1440,
     "shipped": "2026-12-07T14:19:28Z",
-    "until": null,
+    "until": "2026-12-07T18:19:30Z",
     "source": {
       "kind": "portfolio",
       "ref": "853702d",
@@ -1385,6 +1453,23 @@
     },
     "note": "",
     "path": "versions/starcount/2026-12-07-sharp/site/starcount/index.html?v=0d735854"
+  },
+  {
+    "project": "starcount",
+    "id": "2026-12-07-navx",
+    "name": "home bar",
+    "page": "site/starcount/index.html",
+    "width": 1440,
+    "shipped": "2026-12-07T18:19:30Z",
+    "until": null,
+    "source": {
+      "kind": "portfolio",
+      "ref": "365e780",
+      "commit": "365e7806167312da6ba03ef14ff0543ec3701f77",
+      "committed": "2026-12-07T18:18:52Z"
+    },
+    "note": "",
+    "path": "versions/starcount/2026-12-07-navx/site/starcount/index.html?v=935127ec"
   },
   {
     "project": "statefarm",
